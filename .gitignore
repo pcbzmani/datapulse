@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+*.log
+__pycache__/
+.claude/
+.DS_Store
+.netlify/
+*.tsbuildinfo

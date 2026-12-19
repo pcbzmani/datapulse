@@ -1,0 +1,30 @@
+{
+  "name": "datapulse",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "DataPulse — Daily Mobile-First AI & Data Engineering News Brief + Morning Newsletter",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "pipeline:fetch": "python pipeline/fetch_and_summarize.py",
+    "pipeline:newsletter": "python pipeline/send_newsletter.py --dry-run"
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.0.14",
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "tailwindcss": "^4.0.14",
+    "typescript": "^5.7.2",
+    "vite": "^6.2.2"
+  }
+}

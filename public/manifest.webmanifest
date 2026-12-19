@@ -1,0 +1,17 @@
+{
+  "name": "DataPulse — AI & Data Engineering Brief",
+  "short_name": "DataPulse",
+  "description": "Daily mobile-first AI & Data Engineering morning brief and newsletter.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
