@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T18:30:15Z",
+    "generatedAt": "2026-12-19T18:40:09Z",
     "editionDate": "2026-12-19",
-    "editionLabel": "Dec 19, 2026 · 9:30 PM Doha",
+    "editionLabel": "Dec 19, 2026 · 9:40 PM Doha",
     "aiMode": "deterministic",
     "totalStories": 84,
     "topicCounts": {
@@ -14,7 +14,7 @@
       "graph": 12,
       "data-eng": 12
     },
-    "sourcesSucceeded": 15,
+    "sourcesSucceeded": 16,
     "sourcesAttempted": 18
   },
   "digestTitle": "Morning Intelligence Brief — Dec 19, 2026",
@@ -636,6 +636,22 @@
       "aiEnriched": false
     },
     {
+      "id": "56b7a43d540e",
+      "title": "I used Claude Code to do something I had no talent for, and it changed how I think about creativity",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOczhGckQyZ0ZrSGZXNGZFRm1VbG9GbXRQTkxqbWVIcHpNMTFnWXNBbjZnaFpVXzNQZ1QyUFpkZDhFMlVKdmhMZDFyXy10MW5BUzdlcUZ5cGFpWkc5aDBoRHV4NzBCMFQtOXRhMVY5amplRzBwUDR4WjNadW50QzFZZjZQZENPWUZISUJCTU5jblAyVDRCM2haUXNIakJnMUFsSkNXRVBpRUF0Q0hjclJxWGJWaFRiWk10T1ZB?oc=5",
+      "source": "XDA",
+      "topic": "claude",
+      "publishedAt": "2026-12-19T11:00:19Z",
+      "readTimeMinutes": 3,
+      "summary": "XDA covers a new development in the Anthropic Claude ecosystem: I used Claude Code to do something I had no talent for, and it changed how I think about creativity. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
+      "tags": [
+        "Developer Tools"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
       "id": "63a0bb74202a",
       "title": "Anthropic announces price of $83 per share for IPO",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeGtzX0VWMHdDcXRlZnk0MU9RXzJoeXlsNXktaFVkNUpwd1FkbEhGcFhtdXpwTFNwOGVpamF5RDk0VnVONXpQdTVVQlU5cUoycmZQOU1VVGNldVFEdEVtTzZwUjltRVAyWm9TVUs3dXFXTHZtc2FMOW9ES2w0T1RDVkNiUnMxRUdKX1UyVE9pNNIBlAFBVV95cUxOdGZELTI0MzFSZWdEWmpPREJUdFU0WjNpQzNoSllJbmhfUjc3U0FNaTA0MXFrMDVTcVZUY01XOUVUUXlJb1BEUHhQMWRxd2N5QW9ucHlZcF9USEx1cHVZaVVkNm1WR21HY08xYkptZ3FWYmo1djAtcm1QcmdEdkx2TGdzc0w1dWI1aHY3T0RETURnNlB0?oc=5",
@@ -702,22 +718,6 @@
       "interconnectionIds": [
         "conn-2-lakehouse-iceberg"
       ],
-      "aiEnriched": false
-    },
-    {
-      "id": "804d6958c587",
-      "title": "Expanding our safeguards on AI research",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5",
-      "source": "Anthropic",
-      "topic": "claude",
-      "publishedAt": "2026-12-19T01:45:19Z",
-      "readTimeMinutes": 3,
-      "summary": "Anthropic covers a new development in the Anthropic Claude ecosystem: Expanding our safeguards on AI research. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
       "aiEnriched": false
     },
     {
