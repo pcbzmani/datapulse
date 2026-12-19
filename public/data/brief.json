@@ -1,8 +1,8 @@
 {
   "meta": {
-    "generatedAt": "2026-12-19T18:24:53Z",
+    "generatedAt": "2026-12-19T18:30:15Z",
     "editionDate": "2026-12-19",
-    "editionLabel": "Dec 19, 2026 · 9:24 PM Doha",
+    "editionLabel": "Dec 19, 2026 · 9:30 PM Doha",
     "aiMode": "deterministic",
     "totalStories": 84,
     "topicCounts": {
@@ -14,7 +14,7 @@
       "graph": 12,
       "data-eng": 12
     },
-    "sourcesSucceeded": 16,
+    "sourcesSucceeded": 15,
     "sourcesAttempted": 18
   },
   "digestTitle": "Morning Intelligence Brief — Dec 19, 2026",
