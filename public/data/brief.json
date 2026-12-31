@@ -1,14 +1,14 @@
 {
   "meta": {
-    "generatedAt": "2026-12-30T10:13:56Z",
-    "editionDate": "2026-12-30",
-    "editionLabel": "Dec 30, 2026 · 1:13 PM Doha",
+    "generatedAt": "2026-12-31T10:06:09Z",
+    "editionDate": "2026-12-31",
+    "editionLabel": "Dec 31, 2026 · 1:06 PM Doha",
     "aiMode": "deterministic",
     "totalStories": 84,
     "topicCounts": {
-      "openai": 12,
+      "openai": 13,
       "claude": 12,
-      "gemini": 12,
+      "gemini": 11,
       "databricks": 12,
       "snowflake": 12,
       "graph": 12,
@@ -17,12 +17,12 @@
     "sourcesSucceeded": 15,
     "sourcesAttempted": 18
   },
-  "digestTitle": "Morning Intelligence Brief — Dec 30, 2026",
+  "digestTitle": "Morning Intelligence Brief — Dec 31, 2026",
   "digestBullets": [
-    "OpenAI: ChatGPT's Edit button is disappearing for some users, and OpenAI has no timeline for a fix (Android Authority).",
-    "Snowflake: MediaWallah - Customer identity infrastructure (yespress.io).",
-    "Neo4j & Graph: Next-Gen Intelligent Model Unveiled: Breakthroughs in Performance and Cost Efficiency (Baidu AI Cloud).",
-    "Data Eng Blogs: 3 Best Company Search APIs for Finding Software Vendors in 2027 (Medium Data Eng).",
+    "OpenAI: ChatGPT beats Gemini at its own game on Android (Android Police).",
+    "Snowflake: Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027? (The Motley Fool).",
+    "Neo4j & Graph: Shared Memory Across Claude, Codex & ChatGPT | Tortoise (Howl.Link).",
+    "Data Eng Blogs: One Glue Upgrade Can Break Production: How to Upgrade Old Jobs with a Way Back (Medium Data Eng).",
     "Cross-ecosystem signal — Agents & MCP: AI Agents & Tool Protocols Converging Across Platforms spanning 4 topics."
   ],
   "interconnections": [
@@ -30,30 +30,32 @@
       "id": "conn-1-agents-mcp",
       "title": "AI Agents & Tool Protocols Converging Across Platforms",
       "theme": "Agents & MCP",
-      "explanation": "Across Google Gemini, Neo4j & Graph, Anthropic Claude, and Databricks, 4 stories converge on Agents & MCP. Both frontier labs and enterprise data platforms are standardizing how autonomous agents call tools, query governed data, and execute multi-step engineering workflows.",
+      "explanation": "Across Data Eng Blogs, Neo4j & Graph, Google Gemini, and OpenAI, 4 stories converge on Agents & MCP. Both frontier labs and enterprise data platforms are standardizing how autonomous agents call tools, query governed data, and execute multi-step engineering workflows.",
       "storyIds": [
-        "1fe79cef03fb",
+        "1bc246af9652",
         "c476143cfd45",
-        "b43fb694a889",
-        "d2296b690e64"
+        "99f51489acee",
+        "ad9377151e9a"
       ],
       "topics": [
-        "gemini",
+        "data-eng",
         "graph",
-        "claude",
-        "databricks"
+        "gemini",
+        "openai"
       ]
     },
     {
       "id": "conn-2-lakehouse-iceberg",
       "title": "Open Table Formats & Lakehouse Interoperability",
       "theme": "Lakehouse & Iceberg",
-      "explanation": "Across Databricks and Google Gemini, 2 stories converge on Lakehouse & Iceberg. Iceberg and Delta interoperability continues reshaping warehouse vs. lakehouse boundaries, reducing vendor lock-in for multi-engine analytics teams.",
+      "explanation": "Across Data Eng Blogs, Databricks, and Google Gemini, 3 stories converge on Lakehouse & Iceberg. Iceberg and Delta interoperability continues reshaping warehouse vs. lakehouse boundaries, reducing vendor lock-in for multi-engine analytics teams.",
       "storyIds": [
-        "3de04962d98d",
+        "c4cb954d6f66",
+        "96c405bbd856",
         "99f51489acee"
       ],
       "topics": [
+        "data-eng",
         "databricks",
         "gemini"
       ]
@@ -62,17 +64,17 @@
       "id": "conn-3-graphrag-knowledge-graphs",
       "title": "Structured Context, RAG & Knowledge Graphs for Reliable AI",
       "theme": "GraphRAG & Knowledge Graphs",
-      "explanation": "Across Neo4j & Graph, Snowflake, Anthropic Claude, and Databricks, 4 stories converge on GraphRAG & Knowledge Graphs. Teams moving past naive vector search are pairing LLMs with knowledge graphs, semantic layers, and structured retrieval to curb hallucinations in production.",
+      "explanation": "Across Neo4j & Graph, Data Eng Blogs, Snowflake, and Databricks, 4 stories converge on GraphRAG & Knowledge Graphs. Teams moving past naive vector search are pairing LLMs with knowledge graphs, semantic layers, and structured retrieval to curb hallucinations in production.",
       "storyIds": [
-        "4744b14b7d1a",
+        "df26cf2e0213",
+        "8c173bc013b0",
         "a6f0ea3a4094",
-        "b43fb694a889",
         "d2296b690e64"
       ],
       "topics": [
         "graph",
+        "data-eng",
         "snowflake",
-        "claude",
         "databricks"
       ]
     },
@@ -80,17 +82,17 @@
       "id": "conn-4-ai-models-reasoning",
       "title": "Frontier Model Releases Shifting Cost-Performance Tradeoffs",
       "theme": "AI Models & Reasoning",
-      "explanation": "Across Google Gemini, OpenAI, Anthropic Claude, and Neo4j & Graph, 4 stories converge on AI Models & Reasoning. Rapid leaps in reasoning, context length, and inference latency across major model providers directly alter build-vs-buy and routing strategies for AI pipelines.",
+      "explanation": "Across OpenAI, Anthropic Claude, Google Gemini, and Neo4j & Graph, 4 stories converge on AI Models & Reasoning. Rapid leaps in reasoning, context length, and inference latency across major model providers directly alter build-vs-buy and routing strategies for AI pipelines.",
       "storyIds": [
+        "714df54e74c4",
+        "64ac06407fa7",
         "626a9cf1fa76",
-        "e2a3a90aa262",
-        "b8908910973c",
         "be957c3efb10"
       ],
       "topics": [
-        "gemini",
         "openai",
         "claude",
+        "gemini",
         "graph"
       ]
     },
@@ -98,31 +100,31 @@
       "id": "conn-5-enterprise-data-cloud",
       "title": "Enterprise Data Clouds Racing to Embed Native AI",
       "theme": "Enterprise Data Cloud",
-      "explanation": "Across Data Eng Blogs, Snowflake, Neo4j & Graph, and Databricks, 4 stories converge on Enterprise Data Cloud. Cloud data platforms are bringing LLM inference, governance, and analytics closer to where enterprise datasets already live—cutting data movement overhead.",
+      "explanation": "Across Data Eng Blogs, Snowflake, Databricks, and Neo4j & Graph, 4 stories converge on Enterprise Data Cloud. Cloud data platforms are bringing LLM inference, governance, and analytics closer to where enterprise datasets already live—cutting data movement overhead.",
       "storyIds": [
-        "31a463706813",
+        "f042e4ed83fd",
         "185badb803bc",
-        "aa0ee6761106",
-        "d3740e3443e0"
+        "3de04962d98d",
+        "aa0ee6761106"
       ],
       "topics": [
         "data-eng",
         "snowflake",
-        "graph",
-        "databricks"
+        "databricks",
+        "graph"
       ]
     }
   ],
   "stories": [
     {
-      "id": "e2a3a90aa262",
-      "title": "ChatGPT's Edit button is disappearing for some users, and OpenAI has no timeline for a fix",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xQUdnbHNwa0J2cmpQYy1ERFNYcnpWMV9rUFhwc3h0ekhSVmhDanVnbmowOXNNNVpGSzQ0YWE0dDczZFlOT2wwQkNRb3FEcmNKdExwMm9oZ3RpR3JneWk0SWg3VVdJeDJoMS1HUHVqQUdWZzR3aDk3bHZMd1d4UQ?oc=5",
-      "source": "Android Authority",
+      "id": "714df54e74c4",
+      "title": "ChatGPT beats Gemini at its own game on Android",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQUN1RUxlV2ZlOXdkZ1c5QmxNQzZaWWk0Mnd2TFVJRGd6anY5cS03Nkk5S0FTTjZjVDJkejUxVkMxZk16TEFheGdYV2szdU1Fak1ldEhkYThsZTZMcjNiU08zaXRqdjlfdnFhUmNMZHpQU2l5Vi1EYU51Njk4U0JBUmFURkg?oc=5",
+      "source": "Android Police",
       "topic": "openai",
-      "publishedAt": "2026-12-30T10:07:00Z",
+      "publishedAt": "2026-12-31T10:00:17Z",
       "readTimeMinutes": 3,
-      "summary": "Android Authority covers a new development in the OpenAI ecosystem: ChatGPT's Edit button is disappearing for some users, and OpenAI has no timeline for a fix. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "summary": "Android Police covers a new development in the OpenAI ecosystem: ChatGPT beats Gemini at its own game on Android. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
       "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
       "tags": [
         "AI Models"
@@ -133,94 +135,30 @@
       "aiEnriched": false
     },
     {
-      "id": "c779e513a9bf",
-      "title": "3 Best Company Search APIs for Finding Software Vendors in 2027",
-      "url": "https://medium.com/@xverum/3-best-company-search-apis-for-finding-software-vendors-in-2027-08ca90177777?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T10:02:54Z",
+      "id": "cfbef2471b40",
+      "title": "Anthropic gives Microsoft a new kind of rival",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZzhxeTdXeGxQRXptb3pWNW0yYk1xZFNncUZrSlg2eVgxNFdydzBwNTdLeEtFM0ZyQTdmNWlscFJGamd6Q2hybkxTaVJSYWRtdExFQ25hcGI0MU91WVY4V0paQ3ZCLURNOC1RVGxwbTVlX0NRVUhqMHNkY3F3NE1IeDh1TlluUGZmM3ZHeXpmOGdoay1ZckdIcG1jbnJldw?oc=5",
+      "source": "Business Insider",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T10:00:00Z",
       "readTimeMinutes": 3,
-      "summary": "Ask Xverum is our first pick for finding software vendors when you can describe the product but don’t know which industry code to use. It… Continue reading on Medium ».",
-      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "summary": "Business Insider covers a new development in the Anthropic Claude ecosystem: Anthropic gives Microsoft a new kind of rival. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
       "tags": [
-        "Developer Tools"
+        "AI Models"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
     },
     {
-      "id": "fb71d5c72024",
-      "title": "“The number looks right.”",
-      "url": "https://medium.com/@sowmyaanjanic/the-number-looks-right-961b71675810?source=rss------data_engineering-5",
+      "id": "cdf115e56f28",
+      "title": "One Glue Upgrade Can Break Production: How to Upgrade Old Jobs with a Way Back",
+      "url": "https://medium.com/@karthikbharata/one-glue-upgrade-can-break-production-how-to-upgrade-old-jobs-with-a-way-back-b61ef542f2c4?source=rss------data_engineering-5",
       "source": "Medium Data Eng",
       "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:58:21Z",
+      "publishedAt": "2026-12-31T09:57:05Z",
       "readTimeMinutes": 3,
-      "summary": "Four words that have quietly cost more credibility than any outage. Here is what we built so we would never have to say them again.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
-      "tags": [
-        "Pipelines"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "47cb158952e3",
-      "title": "The Evolution of Data Engineering: From Traditional ETL to Modern Data Platforms",
-      "url": "https://medium.com/@prakashkumar.85218/the-evolution-of-data-engineering-from-traditional-etl-to-modern-data-platforms-058d0a18eb8e?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:56:13Z",
-      "readTimeMinutes": 3,
-      "summary": "Medium Data Eng covers a new development in the Data Eng Blogs ecosystem: The Evolution of Data Engineering: From Traditional ETL to Modern Data Platforms. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
-      "tags": [
-        "Pipelines"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "177f92ed074f",
-      "title": "Beyond Data Quality: Building an Intelligent Data Observability and Governance Architecture",
-      "url": "https://medium.com/@prakashkumar.85218/beyond-data-quality-building-an-intelligent-data-observability-and-governance-architecture-063c9bffa2a2?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:48:25Z",
-      "readTimeMinutes": 3,
-      "summary": "Medium Data Eng covers a new development in the Data Eng Blogs ecosystem: Beyond Data Quality: Building an Intelligent Data Observability and Governance Architecture. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
-      "tags": [
-        "Governance"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "d6630aa1974e",
-      "title": "Beyond Data Validation: Engineering Intelligent and Reliable Data Pipelines",
-      "url": "https://medium.com/@likithat1831/beyond-data-validation-engineering-intelligent-and-reliable-data-pipelines-0d1a4b8df5b4?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:37:27Z",
-      "readTimeMinutes": 3,
-      "summary": "Exploring automated validation, data observability and AI-assisted anomaly detection in modern data engineering. Continue reading on Medium ».",
-      "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
-      "tags": [
-        "Pipelines"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "b3b2fc5716a6",
-      "title": "2026 Veritabanı Almanağı",
-      "url": "https://kendime-notlar.medium.com/2026-veritaban%C4%B1-almana%C4%9F%C4%B1-946918984f40?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:36:20Z",
-      "readTimeMinutes": 3,
-      "summary": "DATAWISER PULSE Continue reading on Medium ».",
+      "summary": "A failed upgrade can mean broken reports and hours of debugging. Here is how AWS Glue auto upgrade lowers that risk, and what you still… Continue reading on Medium ».",
       "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
       "tags": [
         "Data Engineering"
@@ -229,31 +167,529 @@
       "aiEnriched": false
     },
     {
-      "id": "574482dafa8f",
-      "title": "PySpark Pain Points, Part 2: Why Your Job Sticks at 99%",
-      "url": "https://medium.com/@joshnasachu272/pyspark-pain-points-part-2-why-your-job-sticks-at-99-d6e4b093cd1e?source=rss------data_engineering-5",
+      "id": "f042e4ed83fd",
+      "title": "How to Become a Data Engineer in 2027: Learn Databricks Before Kafka",
+      "url": "https://medium.com/data-science-collective/how-to-become-a-data-engineer-in-2027-learn-databricks-before-kafka-2c54c14bfd8c?source=rss------data_engineering-5",
       "source": "Medium Data Eng",
       "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:31:39Z",
+      "publishedAt": "2026-12-31T09:56:40Z",
       "readTimeMinutes": 3,
-      "summary": "The report was instant on 5 rows. On 5 million orders, it reached 99% and just sat there.",
+      "summary": "I’d start with SQL and Python. After that, my order looks slightly different from the usual advice.",
       "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
       "tags": [
-        "Spark"
+        "SQL & BI",
+        "Pipelines"
+      ],
+      "interconnectionIds": [
+        "conn-5-enterprise-data-cloud"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "310681f47826",
+      "title": "Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOU4wc1RhSXlZMXJBbzV3enNUamZOcG5QZ1c5SUV1VHFRaGFCdEtnUEdNOE12dnRxaVFQbDFNOTFFekg5YjlXM0l0RTk5NzFLMTBidWU4TDZ1TG1wbExrNWpQMi1FWHpkMGo5cGd1VGR6WEEwUU5zcEdkX0Y4d2pGU0x3WG9mNUZhUzNmUEtRNUg5eXNlbkZmMGRjaUdsTlJZT01wYnd4V0dsV0lkdUNTNWlnZ2dMNk5FR0E?oc=5",
+      "source": "The Motley Fool",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-31T09:45:02Z",
+      "readTimeMinutes": 3,
+      "summary": "The Motley Fool covers a new development in the Snowflake ecosystem: Palantir vs. Snowflake: Which Is the Better AI Software Stock to Own for 2027?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
     },
     {
-      "id": "b8908910973c",
-      "title": "CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNalNmcmdiMFc1WjkzWlp5VWFoQUN0TExHYzMzTnQ1aEtUSXF6VW8xX2JPbm5rcUx6RkRMdlNXSThpeW9uWDJhbk9ON295MXczQmh4cnIxWjJWejdma3d0d2QxbWoxNjJsdzZlVWJnV05sS1F4ZFVVRWEybjRLWDBqS3pfRWVoZFlTOEhtRTlsaVpiaEoyTkM3NFlIdXRkdw?oc=5",
+      "id": "d74d5b87d4a9",
+      "title": "Where Did This Number Come From?",
+      "url": "https://medium.com/@venkatekkuluri/where-did-this-number-come-from-baedf7ee5fdc?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T09:38:55Z",
+      "readTimeMinutes": 3,
+      "summary": "Data lineage in dbt: trace any dashboard figure back to its source using dbt Continue reading on Medium ».",
+      "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
+      "tags": [
+        "Pipelines"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "b17e3b3e3c9f",
+      "title": "FT: OpenAI, Apple and Rivals Line Up 2027 AI Device Launches as CES 2027 Preview Heats Up",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaGMyWWVRaTlJemVUWnJhSG9QWFZSdU1NTTFjbmpGNFdwaWV3dU5FdFBTYzlRbEUyRWc0OWNuTzNBLWk0RjdORWMwVElCaXd5WXdrX2piRXMyVGgzMWFZb3VmRXU0M09mUzVPSVdOaTZVeEltVWZmeDJDRHB1NmpleGpfUDdtT3dqSXdxbVl2YXFkbmltTjgxWGt6NXBfeUVxTm1CU1RESHg?oc=5",
+      "source": "AI Weekly",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T09:33:58Z",
+      "readTimeMinutes": 3,
+      "summary": "AI Weekly covers a new development in the OpenAI ecosystem: FT: OpenAI, Apple and Rivals Line Up 2027 AI Device Launches as CES 2027 Preview Heats Up. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "f30de9cffb5a",
+      "title": "What Should You Be Able to Build After Completing a Data Engineering Course in Kerala?",
+      "url": "https://medium.com/@akshaykrishn1289/what-should-you-be-able-to-build-after-completing-a-data-engineering-course-in-kerala-54e6cd4ce766?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T09:20:01Z",
+      "readTimeMinutes": 3,
+      "summary": "Knowing Python, SQL and cloud technologies does not automatically make someone a data engineer. The real test begins when a business needs… Continue reading on Medium ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "SQL & BI"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "8165eb6c316a",
+      "title": "Microsoft Azure Data Engineering Course | Azure Databricks",
+      "url": "https://medium.com/@naveenkvisualpath/microsoft-azure-data-engineering-course-azure-databricks-ced35c83302b?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T09:10:03Z",
+      "readTimeMinutes": 3,
+      "summary": "Best Azure Data Engineer Training Institute in 2027 Continue reading on Medium ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "Data Engineering"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "8c173bc013b0",
+      "title": "Seven Ways to Organize Data Storage for Analytics",
+      "url": "https://medium.com/@BIWave/data-warehouse-3c863d282a92?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T09:01:03Z",
+      "readTimeMinutes": 3,
+      "summary": "There are several ways how you can organize data storage. Continue reading on Medium ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "RAG",
+        "SQL & BI"
+      ],
+      "interconnectionIds": [
+        "conn-3-graphrag-knowledge-graphs"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "877a5889a960",
+      "title": "Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch.",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOHdRYmV6X2xKMDdWemhCWVp6OVVJT0ZJWkIyeHBjVXoyek95SUR6VFVUaXhnR2hKNlRpbHdfQl9GMjFNZHFvZ3htV3VJbXFid010bjhXNll3MGQ3QkRXWDFwUktCNE9uT2lsQ2RlX0I2X2dJcjRXcWo2TzYxVEE2TF90TnZ1TW1XcHhVME9ublVwNmlsaDJsdkJmOHdLSzlRN2lPakVoZEwxTWdZdHhXejBfNXVNM1FwQThN?oc=5",
+      "source": "Nasdaq",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T08:58:00Z",
+      "readTimeMinutes": 3,
+      "summary": "Nasdaq covers a new development in the Anthropic Claude ecosystem: Up to 303 Million More Anthropic Shares Can Be Sold Starting Jan. 5. Here's What the Stock Did After December's Batch. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c37a9183c0c7",
+      "title": "Choosing a Data Engineering Course in Kerala: What Really Matters?",
+      "url": "https://medium.com/@akshaykrishn1289/choosing-a-data-engineering-course-in-kerala-what-really-matters-6238b10aed51?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:43:29Z",
+      "readTimeMinutes": 3,
+      "summary": "If a company’s transaction records are duplicated, customer information is inconsistent, or sales data arrives late, even the most… Continue reading on Medium ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "Data Engineering"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c78a6c676801",
+      "title": "KS AI & Cloud Solutions: Data Analytics, Power BI, RPA & Cloud Consulting Services for the USA, UK…",
+      "url": "https://medium.com/@suman.ksacsolutions.dev/ks-ai-cloud-solutions-data-analytics-power-bi-rpa-cloud-consulting-services-for-the-usa-uk-307d04fb3e93?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:42:51Z",
+      "readTimeMinutes": 3,
+      "summary": "Transform Your Business with Professional Data Analytics Consulting Services Continue reading on Medium ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "SQL & BI"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c4cb954d6f66",
+      "title": "Apache Hudi: The Complete Guide to Building a Modern Data Lakehouse",
+      "url": "https://medium.com/@Ahmed_Abdulwahid/apache-hudi-the-complete-guide-to-building-a-modern-data-lakehouse-a382adf94adc?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:33:35Z",
+      "readTimeMinutes": 3,
+      "summary": "Imagine you’re building a data platform that stores billions of records. Continue reading on Medium ».",
+      "whyItMatters": "Impacts open table format strategy, cross-engine catalog interoperability, and long-term storage lock-in.",
+      "tags": [
+        "Lakehouse",
+        "Open Source"
+      ],
+      "interconnectionIds": [
+        "conn-2-lakehouse-iceberg"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "1bc246af9652",
+      "title": "Rethinking Idempotency in Autonomous Data Systems",
+      "url": "https://medium.com/hooman-in-the-loop/rethinking-idempotency-in-autonomous-data-systems-67892b431c72?source=rss------data_engineering-5",
+      "source": "Medium Data Eng",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:20:48Z",
+      "readTimeMinutes": 3,
+      "summary": "Picture this, You maintain a payment service that is critical to ensure customers can subscribe to one of the payment plans on your SaaS… Continue reading on Hooman in the loop ».",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "Agents",
+        "Reasoning"
+      ],
+      "interconnectionIds": [
+        "conn-1-agents-mcp"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "cbfea8041b2c",
+      "title": "IITs Offering BTech in Artificial Intelligence and Data Science: Cutoff, Admission Process and Fees",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQekp2X1BwY0tJVlZURHhvc09XSHNlTFBJX0dPc1E1b0s1a2RaOFJ5OTh5bUROclFWVEZYRWJJOExjdTdCZHE1QXJZTWFoNFpUWWhnUWxhaFV1Q0NEZHc3cHZTMVhjUUhmdENYMVlONTl4VmhUN1lQZS1icWZ6OTY3MUkyZm5FWktVZnY2d0tUZkd6dFJQS1pLYzVTUzFOTGkxSS1YQjZMN1VFaG9EVVE2RXhHMm1FLVBWM1l4ck9LTENqaXJ0bzJfNnJhRm9yeW5WamJsSHdhTnVvTnZKcEpreDdQQUNVQ0tCd01QNUdB?oc=5",
+      "source": "Shiksha.com",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:11:50Z",
+      "readTimeMinutes": 3,
+      "summary": "Shiksha.com covers a new development in the Data Eng Blogs ecosystem: IITs Offering BTech in Artificial Intelligence and Data Science: Cutoff, Admission Process and Fees. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "Data Engineering"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "4bb9258e3b92",
+      "title": "IIT Ropar ranks fourth nationally in IIRF AI Institutions Ranking 2026",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWkpwQWZ2blI3STNLU0pJSHBaZFJjSGZfZS1wcWhIOXpQUEVPb0hIQmtYNXF2a3JRSWZabFNRNTRkdTVSM1gxNlN0Q0dCZUw5dFdKenNzdXNJNWFyY2tYby1DUkZYZ0x3VTFlUTZGcFZOY3RUY2t4V3hMRzMyQjFnN0ljYXgxOGhKZkYxRVlrR3gxY2FkR3p6VWpR?oc=5",
+      "source": "GK Today",
+      "topic": "data-eng",
+      "publishedAt": "2026-12-31T08:08:11Z",
+      "readTimeMinutes": 3,
+      "summary": "GK Today covers a new development in the Data Eng Blogs ecosystem: IIT Ropar ranks fourth nationally in IIRF AI Institutions Ranking 2026. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
+      "tags": [
+        "Data Engineering"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c15271c2c083",
+      "title": "Anthropic PBC (ANT) Could Be 94% Overvalued After Everli Partnership News",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnVMVC1NQkcwal9sRFJiZ21Sb3VDQjA4SFg0cGx6VmpiZ28tdmQ1VUdhUDB0X2xlSEFmNWR2SHZLeDMyRFAzYWtDY1hjYjc4U2tCMkhPbFJPYTU0UVh2VDBYNnkxbE90MnVtcllBek9FZ2ZHUldpYTFZYkx4S1FDcGJkMTJvY1ktRm5FUlc3QW03NFZvdEE?oc=5",
       "source": "Yahoo Finance",
       "topic": "claude",
-      "publishedAt": "2026-12-30T09:27:40Z",
+      "publishedAt": "2026-12-31T08:06:13Z",
       "readTimeMinutes": 3,
-      "summary": "Yahoo Finance covers a new development in the Anthropic Claude ecosystem: CIFR Stock’s Anthropic Rally Fades As Insider Sales, Rising Data Center Costs Weigh On Investors. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
+      "summary": "Yahoo Finance covers a new development in the Anthropic Claude ecosystem: Anthropic PBC (ANT) Could Be 94% Overvalued After Everli Partnership News. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "1ca08e8bd301",
+      "title": "OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQLU9TOVE0T1o5TlJWbVdqRjM3NlFrY2l6Z3pxTkRRQUJSSnpMRms5eFJ0b1ZabE5yZzJpT2FGOGJ3b21kM2tEN3JvWUVsV3ByYjUxUW1xcGlhYWZmV3FvWnl3Qkc2U0dBOG5rUnJDOTZDZnF6LUdPZXdPWlc1ZVlZLXlaR3lSUnhvSXpsNDdyS3lpMklkMFR6OTJLWQ?oc=5",
+      "source": "shattered.io",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T08:04:50Z",
+      "readTimeMinutes": 3,
+      "summary": "shattered.io covers a new development in the OpenAI ecosystem: OpenAI’s AI Gadget Slips to 2027, 0 Specs Confirmed. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "69559ad40779",
+      "title": "Broadcom backs Oracle's purchase of OpenAI's Jalapeño chips with up to $16 billion",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMm5ENHVaV2RfRVNSY0N5UTBic1BLQzFTMXVKN3JUbmxjQjNNd3VJT1EzdjlEOVNMVXoyRUJqbFQ0UEx2bXlKMTc3VWszYVpKelNSMGJ0REREdlcwOUNvWEdwYnAtRDgzX1NFZ0FpbHU1UVZMbnVQeF85RzJKczZ0ZkJBUm1VVF91SkNwSTBRcHpKSkpkVWFiNWxyaWJCcE1FLWdRY0FiWGVZZTlhLTQydmhaTDgtUQ?oc=5",
+      "source": "Dealroom",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T07:18:16Z",
+      "readTimeMinutes": 3,
+      "summary": "Dealroom covers a new development in the OpenAI ecosystem: Broadcom backs Oracle's purchase of OpenAI's Jalapeño chips with up to $16 billion. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "367a93836263",
+      "title": "UPHOME Smart Living+ at CES 2027: 2 AI Q&A, ChatGPT+Claude",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObUpQQVcwZDJtS2xvR0F0YWJiX0YzY04ta0ljTk5YNW5qVEpaWWxBSnJZQzBFMFZlLU5QZW9iSWV4TzB3Ml9qTTJTbkMzcTZPUzBXYXpZb2VIUnJqN1AzSm1ERVB1aG1IbEpwaHgtOGRZMkRUWGFTYUhSS0FodXpZTkV6OWVSS2d4dkRYX1ExVFA?oc=5",
+      "source": "shattered.io",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T07:08:34Z",
+      "readTimeMinutes": 3,
+      "summary": "shattered.io covers a new development in the OpenAI ecosystem: UPHOME Smart Living+ at CES 2027: 2 AI Q&A, ChatGPT+Claude. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "d09630665d5c",
+      "title": "Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMXpUTnpPQ1dVaE1FdFZ5NU5wbjBrS2tkUUpCSUxRQy16XzNBY0ZjMk1fNVpnMldrZjIzQk9YMW5nYTRJZ0NERFhoa25FUkhXQ0NqVjYzOFpBeWI4TUhoYVNlNmx2ejVMYk12ZEZfaFg1emRuNjU5YmVOMVBxRG9IMjhYSC1IR055ak1YbDJCSFVRdUswYjNoREpiZzVEeGJPZWo2TV9xR3Z1UFB5UVAwZWREejd6VEJN?oc=5",
+      "source": "The Motley Fool",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T06:30:02Z",
+      "readTimeMinutes": 3,
+      "summary": "The Motley Fool covers a new development in the Anthropic Claude ecosystem: Anthropic Jumped 13% Before Joining the Nasdaq-100, Then Fell 4.2% on Day One. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "ab4320257b7e",
+      "title": "Should Raised Revenue Outlook Require Action From Snowflake (SNOW) Investors?",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOLTNnU1RpRlBVaEc5a2w0RTlkT0tkMUstNzBTd2pGQkJ5cU5GVURXRVdOYURNb1BJTlk2LWF0M1E0c1ZpdWRwbDVvWmhHcHFHdFNQXzhUVGpGdmZMbkxjR21MV0llYlU2cGM0Q3Bzc3RCXzBjTXlSb1NReHJyTHk3OERPcUpuVkNLZVp6dzBGTUotVWFvZXJwdFhkODJKWWUzbkFQMWFYcnRkd2hkdHA1czJFWDc2alEydkFfRmZtZm9KNmPSAcgBQVVfeXFMT3VVOFJEUWVZS01iVUxkZ1lpUVloS2RaaU94YktXeERSNk5jOUU4eEZvT3djQlR1N2JBWnVDd2NtaFdJdXJoRXNaRWFDOF82TVBxa1IxcHplS29BOXpodDJ2MUFfODI5ZkZUaHNWdVc1Q1JIamZIdzcweTRrMnV4VWFvRTNYa2JmbmNNTlA0TWM3SXlKeE43UExLYUVMcTJGQXg4a1dRZXZCcHVMQXdLTTEySWVtRlhab0xsMkEtVmgwSVJXMzAyblM?oc=5",
+      "source": "Simply Wall St",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-31T06:09:35Z",
+      "readTimeMinutes": 3,
+      "summary": "Simply Wall St covers a new development in the Snowflake ecosystem: Should Raised Revenue Outlook Require Action From Snowflake (SNOW) Investors?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "96c405bbd856",
+      "title": "5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbFNtb0FzdXRaU0xLU1lGVlg3VVVJVjlwbEczNW94cEh4RzZOWHNQZ3ltdFR6R2pGcGwyTlVjTFoxWFEyckhUVzh6LTlTMHZuWUh2Sm4zRDlYdDRaOVJHMWV5SWRDaERvbnVaYW1ERVNNMURMbTJNbVBaaS12X2s5eFZDYy04N3FScXQwaTQwOVNKbFZwSUt5eXZ4ZWpoSHpkazc5a0g2ek1mRXJaVEJET3FrelpfNmZyMlh6QzdHQUpIam9ISTh4dUdGV1hhU0JMY2pxTUVKclRmTUowbHc?oc=5",
+      "source": "saastr.com",
+      "topic": "databricks",
+      "publishedAt": "2026-12-31T05:12:54Z",
+      "readTimeMinutes": 3,
+      "summary": "saastr.com covers a new development in the Databricks ecosystem: 5 Interesting Learnings from Databricks at $8 Billion in Run-Rate: 70% Growth, a $236B Valuation, and Snowflake Closing the Gap. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
+      "tags": [
+        "Lakehouse"
+      ],
+      "interconnectionIds": [
+        "conn-2-lakehouse-iceberg"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "d9e30c5475df",
+      "title": "New Year 2027: Best AI Prompts to Create Themed Images on ChatGPT and Gemini for Free",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPV0VaZnJiYzV6SC1XU1J2N1NRSmRLWjJuRzBtLUdaT1lmbTNtNDVNa2JvRVBaeG84UWtJa3BZMEpSVjdSejJkY2h0blo0aHhYLXZnYzE1S3Q4blZzakRSX2ZTa2lqZGZDbnR6cHJIa0U2RXFOdmxDc3k3WkcxNGh6aUNUTFhMbkNneTVDLWdhOVljMlV1bG0xZVRxdXlxMHpDSWpuWmpQMzh1dE5MazdyLTh0UW96MlpjbzdCdw?oc=5",
+      "source": "Mashable India",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T04:31:45Z",
+      "readTimeMinutes": 3,
+      "summary": "Mashable India covers a new development in the OpenAI ecosystem: New Year 2027: Best AI Prompts to Create Themed Images on ChatGPT and Gemini for Free. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "65242d5f71cc",
+      "title": "Anthropic Loses Full Credibility: Confirms Trojan Malware Is Also Implanted On Mobile End",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1tMzhNVUlJZTBvSmVnekVEbFJHQU9IYkhoS2JjM09nWVYwelJCdlRvY2dKbUo0RURlOFc2VFltdGQ3dlBWTVJXNVpiaV9KQUJ6c1Bn?oc=5",
+      "source": "36Kr",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T04:30:47Z",
+      "readTimeMinutes": 3,
+      "summary": "36Kr covers a new development in the Anthropic Claude ecosystem: Anthropic Loses Full Credibility: Confirms Trojan Malware Is Also Implanted On Mobile End. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "ad9377151e9a",
+      "title": "Connect Your AI Tools to Facebook: ChatGPT & Claude MCP Guide",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE95NlBfQ1Zna2pWR040XzRjNzIyTXhQQjl6SWtaMWNYcUk0S3VtYnpXRk5JVWpSeGQ2T19ULVZuNEIxVkVUSlJvV1FvTkVfZFFLWVBWQ04zZDNqSU1hU3BZ?oc=5",
+      "source": "Metricool",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T04:16:14Z",
+      "readTimeMinutes": 3,
+      "summary": "Metricool covers a new development in the OpenAI ecosystem: Connect Your AI Tools to Facebook: ChatGPT & Claude MCP Guide. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
+      "tags": [
+        "MCP"
+      ],
+      "interconnectionIds": [
+        "conn-1-agents-mcp"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "c1969c13d95b",
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "source": "Reuters",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T03:49:07Z",
+      "readTimeMinutes": 3,
+      "summary": "Reuters covers a new development in the Anthropic Claude ecosystem: EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "bda248280a42",
+      "title": "Missed Snowflake (SNOW)'s Run? What Holders Had To Believe",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS2VlaGV5U3FsTnc3OFU1ZG9VbHdUam1scV9yQUs5ckc2SXpMNlA0MHpyZ2s5Y0laX0tmdzJzcEpfUjFCc28xdHpHckdualJZNWxnYm5pNlVwQS1kc2M0V25hWmcxVnN3am9YWEMweXdMRXdfejJTbkNZMWdmeWt6Qjl4NUVCZjNXR1dSYWc4MUFiNFdsY0ExZ3ozMVJSbkk?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-31T03:12:00Z",
+      "readTimeMinutes": 3,
+      "summary": "Yahoo Finance covers a new development in the Snowflake ecosystem: Missed Snowflake (SNOW)'s Run? What Holders Had To Believe. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "01e22d30d6c8",
+      "title": "Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT2gxa0Z1cWlGTnowcjZpemhRa1RQZF93eTA2dWlPVDFHYzA4Wnc2TGJwNHJtVWEtai1Mek5sM2dYZ254QWVKckJPTTYzTDFpcjkxOEN5bU1PX24yNXgzbllrOVlpaEVfbTJBaUdydGVtcW4xM0dRX3d1NGRKaXUyWmJPUkhBYklfZ0t0aGdrVS1rY0dXT1Q3M0xRenlHd0U0N1U5RTlMcW5UYmFjVEdTbkxYVm8?oc=5",
+      "source": "The Motley Fool",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-31T02:45:00Z",
+      "readTimeMinutes": 3,
+      "summary": "The Motley Fool covers a new development in the Snowflake ecosystem: Fastly vs. Snowflake: Which Tech Stock Is a Better Buy for 2027?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "df26cf2e0213",
+      "title": "Shared Memory Across Claude, Codex & ChatGPT | Tortoise",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE03QkxSclVmRjk2YTFidm9UQ3F6Z2NwNDRiS2twRllFdzVaNWRtWndFcjNKX3BSeFdxU1VN?oc=5",
+      "source": "Howl.Link",
+      "topic": "graph",
+      "publishedAt": "2026-12-31T02:36:29Z",
+      "readTimeMinutes": 3,
+      "summary": "Howl.Link covers a new development in the Neo4j & Graph ecosystem: Shared Memory Across Claude, Codex & ChatGPT | Tortoise. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
+      "tags": [
+        "Developer Tools"
+      ],
+      "interconnectionIds": [
+        "conn-3-graphrag-knowledge-graphs"
+      ],
+      "aiEnriched": false
+    },
+    {
+      "id": "19062160fdde",
+      "title": "OpenAI’s Jalapeño Chip Is Getting Real",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQ3IwelE4R3lJamVZRkxCcWp1UkNJZHB0YzgwWG5OZXpCSTlNcm9CZnp0dGhjUWVlazlpS0hYZDRlYzQ2RmNBQjJwTnZBRktUMHJwTE5qV08yLU9ta01DUEZFVE16TUFEeWxqTXptdjQwU2Q5b21NSlZVS0xBRDlMUmlNWXpmLWtRdFRNYkVXTDE3aU16?oc=5",
+      "source": "The Information",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T01:00:00Z",
+      "readTimeMinutes": 3,
+      "summary": "The Information covers a new development in the OpenAI ecosystem: OpenAI’s Jalapeño Chip Is Getting Real. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "7793d06aeabc",
+      "title": "OpenAI details $7.6M in Effingham grants",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQM3J2Z0RsTENubDQ2aXZKSkdxVHhRcDR3MDN6Njl2NEg4TlZFLTZ5UlBLSDd1X25fSUswS0xJLUw1TVhaUlc3cU9rVUpXNzNsT1FucVpYcER1UUVmYTNEZExwSUN1NTY0LUdXcVF3NHk3SXgwOVdQMnFqSmw0TFpSaV91X3E?oc=5",
+      "source": "Statesboro Herald",
+      "topic": "openai",
+      "publishedAt": "2026-12-31T00:06:16Z",
+      "readTimeMinutes": 3,
+      "summary": "Statesboro Herald covers a new development in the OpenAI ecosystem: OpenAI details $7.6M in Effingham grants. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "b839ec5c980a",
+      "title": "Musk says SpaceX-Anthropic dispute resolved after cutoff",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQS3gtN1hIQXlRVkx2WnZEa0U2RnNJNVpSQ1ROVzN3ZnhuQk5VUnFLbnpvb3poT0s0OXl4cnR4S3l3MVRhdVdITk9JVVIxQlpvblRDSUZjQWVkbVZnSEJFUlFlVVNXOXB1U3NNZDRMNWVGNG12Q1Q4akJVeXpBNlJITC1wZFdNd0JCMFN0UHZVM0lFd2ItTmx6U09OONIBoAFBVV95cUxOZ2ZpR0JhTVJVa3lDTGI1Yk5NU0p3S1M4V0FoRGFOZlc4XzB0eWNINDdmRk1lcGlWblJNdUFsRFVTOG1iT09zcWVqQWxCVXEyajBwRTJoc24yX1dUVXNJRUdBZHl6MXlkNkFuREZvcnpkWmxlM2k1dGxDVTM4UzcxR2d2OGx1dWxFUTdrUHA2WjZibDVMWmNUeDBkNUMyY1c2?oc=5",
+      "source": "The Hill",
+      "topic": "claude",
+      "publishedAt": "2026-12-31T00:05:00Z",
+      "readTimeMinutes": 3,
+      "summary": "The Hill covers a new development in the Anthropic Claude ecosystem: Musk says SpaceX-Anthropic dispute resolved after cutoff. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "64ac06407fa7",
+      "title": "Report: SpaceX suspended employees’ access to Anthropic models over AI distillation",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYTcwdV83U0o1S0RDNUdoSkpkZmpvLWlDLVlpUkpjel8ySnU4V0ZTWkRWTkh0ZUlaTndXWmlXVDZrV3ZXQjBXbE81VGp3TzM0YlNwRW9qRTEtZVFfSkRydDlsRlVXelRES0daT2hrUDBMWmZVdG00dl9nX2QyZURqQ1JZc215WkQ0ZEJ6aEdjc19xeHdacGpDTXFRUjdwaW82clI4dHdVTERaNFZkZmloVFdGYzVQcXRLSEE?oc=5",
+      "source": "SiliconANGLE",
+      "topic": "claude",
+      "publishedAt": "2026-12-30T23:37:00Z",
+      "readTimeMinutes": 3,
+      "summary": "SiliconANGLE covers a new development in the Anthropic Claude ecosystem: Report: SpaceX suspended employees’ access to Anthropic models over AI distillation. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
       "tags": [
         "AI Models"
       ],
@@ -263,262 +699,307 @@
       "aiEnriched": false
     },
     {
-      "id": "6a6d420f2b08",
-      "title": "Free open-source alternative to OpenAI Skydive brings AI control to iPhones",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNbjlsbERBQm9RVzdSSEVwZG9nTjlyaWs3YS1jMVk5NDhhREVkUm92b20tbEFkMUVZa3NQU2JCeTVXLVpYNm5HSnBwMlJHMU9HenRkazRfR054Yk56VlFjQmJjaDFoaFQ4cE5TX3VHWHpEWFNaRllrdklpTTBZd0duYmNSOFRScGtwSEJxaGlmSW5Tc1M0M0R3ckE4VVVmMlhrcEhDMjkzOS1rUDE5b19ha0pVYkdMQnBtTVhGOA?oc=5",
-      "source": "Notebookcheck",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T09:24:00Z",
-      "readTimeMinutes": 3,
-      "summary": "Notebookcheck covers a new development in the OpenAI ecosystem: Free open-source alternative to OpenAI Skydive brings AI control to iPhones. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "Open Source"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "1e48ce18245d",
-      "title": "Inside Connect Service: How Our ETL Pipeline Moves 7 TB a Month and Skips No Rows",
-      "url": "https://zoopone.tech/inside-connect-service-how-our-etl-pipeline-moves-7-tb-a-month-and-skips-no-rows-bebc184117ff?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:23:46Z",
-      "readTimeMinutes": 3,
-      "summary": "Part 3 of our Connect Service series: the architecture of 15 pipelines, live CDC and backfills on one VM. Continue reading on Zoop Engineering ».",
-      "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
-      "tags": [
-        "Pipelines"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "b60c545cc681",
-      "title": "A BigQuery Backfill Can Expire Before the Next Report",
-      "url": "https://medium.com/@kirill.fedorov2112/a-bigquery-backfill-can-expire-before-the-next-report-0d106222ebf6?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:13:51Z",
-      "readTimeMinutes": 3,
-      "summary": "A December correction can reconcile today and age out before a January rerun. Plan for the last time the data must be read.",
-      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
-      "tags": [
-        "SQL & BI"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "5e66857f4076",
-      "title": "PySpark Pain Points, Part 1: Why Your Totals Are Wrong",
-      "url": "https://medium.com/@joshnasachu272/pyspark-pain-points-part-1-why-your-totals-are-wrong-e0ebcfcb16ed?source=rss------data_engineering-5",
-      "source": "Medium Data Eng",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T09:09:20Z",
-      "readTimeMinutes": 3,
-      "summary": "My PySpark job ran without a single error, and the total was still wrong. Continue reading on Medium ».",
-      "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
-      "tags": [
-        "Spark"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "8d2ada1a8041",
-      "title": "OpenAI Foundation Reaches $1B in Grants Three Months Early",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOeWZoaXgxd1BXVnJmUVRVZUlqZ1RZa05zZHc4QXpVbUVmWlBUZS0xaFQ5M1pvTXdFekViSDJHVjM5cHh0MEctaGFHd2w4VFhrYlVpUDVWRXllSE5xYVlKckFzOWlOekF6Q0FfY2p1Wmx0ZzNEaEtLbDFKNURFQlVNRE1HMGpsUQ?oc=5",
-      "source": "Emergent",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T09:06:28Z",
-      "readTimeMinutes": 3,
-      "summary": "Emergent covers a new development in the OpenAI ecosystem: OpenAI Foundation Reaches $1B in Grants Three Months Early. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "30088d315d99",
-      "title": "Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9PQmVNV1dCRXViXy1KT3JJRUMyd2xGcHYydlNSOE1YNDlPZ3diamdtZ2ZhSVl0U3d4aHVkNnIyN1BOaS1WbG10ZFRza1FqRVRaMWozZmx4Z0pBaHcwNV9tMUp1YVpvVk5XalI4blJJMkpRXzA?oc=5",
-      "source": "MoneyWise.com",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T09:00:10Z",
-      "readTimeMinutes": 3,
-      "summary": "MoneyWise.com covers a new development in the OpenAI ecosystem: Ditch the dealership: I used ChatGPT to help me buy a car and it saved me thousands — here's how. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "f91a8f1ffab7",
-      "title": "OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027.",
-      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOTd2elJRVEtqSk00QnlFenZpc1h1T3R3X1o1Z19oRXpJRGN3WEdJUHhiVER6bmROeGhvVmd0RWhES1FUazB3RVlTQ3NaRk1HbF9kSXhNTmltSEtTOFkxTnRzcUZuNWhyWnE2WE5UT0Ytc2dQYlNxTXg4emJfOHJtSGNOOTJoeEtzR3VOWTVYUjJRTE5OVXZ3M05WYzFSTGtCYV80QWhPT3luYmVZcUdLNFk0SEZJZWVSSUxjbVJDWDVmZTdlUlJiTTc5bjZkWndJUU1kd1RsQ3hLRnExUjJF?oc=5",
-      "source": "The Motley Fool",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T08:30:02Z",
-      "readTimeMinutes": 3,
-      "summary": "The Motley Fool covers a new development in the OpenAI ecosystem: OpenAI Burned $13.5 Billion Last Quarter and Missed Its Targets. Here’s What It Means for Anthropic in 2027. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "803bdee5e6e1",
-      "title": "Oracle Taps Broadcom for Up to $15.7 Billion Financing for OpenAI’s Jalapeño Chips, Potentially Boosting ChatGPT Maker’s AI Computing Power: Report",
-      "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxPUjhLTU9hc1JHLUVDc2hKTlNlOG82c3JiT3JZX0xpLVdhU0tIYzR1UkExTU9GbjN0Y0NpQXRTbHQ5bnBmTDlVS2cxMnROSzJzVHU5RWFIa2dkZGlrZ2NUZDNKWXBvM2JSMnNDOGtpMm5PMWt5N1EzQWtWVS1LYjNndUxWYmVMMy16Mlo0aENMOVk2MmkwalExLTBXeGFLemxzMEVabncxclpaT1NzdUZFd3N2enhMd0NjWmV1WFVhRHVOcFBlYUZ1X2ZpUjRxeE1LOG8tSHNqdkdLMTNMTWIxejNCdDZIV0RDOXE2U0VpSDdMVG1ZNVZ2WHh3ZG5aV3dkdGhrTDB0TW1maXg2bGV6WGt2Tzk5NnU0NWhCMzRCOTNnaG1MZEUyTE9aSQ?oc=5",
-      "source": "TradingView",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T07:51:00Z",
-      "readTimeMinutes": 3,
-      "summary": "TradingView covers a new development in the OpenAI ecosystem: Oracle Taps Broadcom for Up to $15.7 Billion Financing for OpenAI’s Jalapeño Chips, Potentially Boosting ChatGPT Maker’s AI Computing Power: Report. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "46b1f4f5398f",
-      "title": "ChatGPT limits reset again: OpenAI calls it the last for now",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN0U5M05jNXJhUjF1VXNzc0NSNlhFOUdPUXduZXBXZEVUaFR5Y1ZYX3BCRnBRSDVtVzItUnVldC1rcGEtdENUeW8wdkFsREVTUFRmdUZvVlpwc3puYnNyOFZTaWdacXVvRG5oelZKX1pwYlVmbTRDR0tpdTk1N3VNc1RWYVh1MVczX0NEUl9EckFCZU9RYzFCaU5zRXF5V2FVRVpLbmpfbw?oc=5",
-      "source": "Notebookcheck",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T07:34:57Z",
-      "readTimeMinutes": 3,
-      "summary": "Notebookcheck covers a new development in the OpenAI ecosystem: ChatGPT limits reset again: OpenAI calls it the last for now. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "f015ca9bc466",
-      "title": "I asked ChatGPT for 5 top stocks to buy for my ISA for 2027 for big returns. Here’s what it gave me",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUEpkeTlLanVpLTBRNFJVajFTeGVBcF9HeFBxSzlOSWZhYnJMaWJ0QW9sdENsMDdFTkhUeXNLdHBBelp2QkV0TXlUWF9YalQ3TlM4UEhUcnIyR01jX2NMbTZPTE4xM2xJU0xsb1ZuazQ2YUZSTHNNSWo2b0lHN01yLQ?oc=5",
-      "source": "Yahoo Finance UK",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T07:05:00Z",
-      "readTimeMinutes": 3,
-      "summary": "Yahoo Finance UK covers a new development in the OpenAI ecosystem: I asked ChatGPT for 5 top stocks to buy for my ISA for 2027 for big returns. Here’s what it gave me. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "2f5bdd7e235f",
-      "title": "Oracle Secures $15.7B Broadcom Deal for OpenAI Chips",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQcnBWS013MHpFdHRMQ0doQVc0NTdYM1ViM09XNkczN1Q1SkVPLWF0N3BTcnV0SFVqRmRyVjFjQ1ktS1AtamU1ZV9WaUphbmpFNUZmSlBtUS05NFFfTUlSakJKZS1yMGtIWi1PVHIwVVhqZ1FkMWFOc1BNQ1Y4cmduT0pMMmJrRk1UNkdFSw?oc=5",
-      "source": "The Tech Buzz",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T06:58:38Z",
-      "readTimeMinutes": 3,
-      "summary": "The Tech Buzz covers a new development in the OpenAI ecosystem: Oracle Secures $15.7B Broadcom Deal for OpenAI Chips. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "87ab9d4bd881",
-      "title": "Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOGlVek4wNlRFU252Z0JrdEVDcUxxOVdJMnR3MGxlVTNieGV1MTVaa0ZYVHpyNkN5VElxZ05OVE5WWU1kQjRqanV4dExTczEyVWYxOUd4LWJpNS1kYVNnTm50dENnUUVXZXlRS3cxSlVLTVplbDd6S1hYZDhKc2ZNWTIxVGNiMW1xOHhWbk5DVjJ3Uk1I?oc=5",
-      "source": "The Defiant",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T06:57:52Z",
-      "readTimeMinutes": 3,
-      "summary": "The Defiant covers a new development in the OpenAI ecosystem: Oracle Arranges Up to $15.7B for OpenAI Chips, Report Says. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "7a75f58ab1ad",
-      "title": "Oracle Reportedly Secures Up to $15.7B Broadcom Loan for OpenAI Chips",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPWWtfb1VmUmY1THhmdWFPMTIzeWx0VUpPYm1LclJpVDZob1lHb0llS0dxRFdaT0RIdXRMN2IzSTYzNThwQkVUTlc4VUNLbFhQYVRCbnlLZzVTeDJGTHBVWVBQVHJOMGU2dVNNOW5DOXQ2aEZRWVA3TnVRQlp4QndoSXlJbDRYdFQtSFRKN1E2dHg0R2NP?oc=5",
-      "source": "Unite.AI",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T06:54:03Z",
-      "readTimeMinutes": 3,
-      "summary": "Unite.AI covers a new development in the OpenAI ecosystem: Oracle Reportedly Secures Up to $15.7B Broadcom Loan for OpenAI Chips. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "08dd2e327df4",
-      "title": "OpenAI Foundation Hits $1B Grant Goal Early With 200+ Recipients",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMlJLTjZFaF82dS1MV2p6VF9rRVRzTENxUzJNZXZEUGliMEF5bm5vME54dXZ1Z1FETmdtQ2Eyc3ExTm5kWnVYVWUyU1ZCLVc0S3Iwa1dLU1hLMllKazR3VUpSaktXcFZnb0lod2dUTTRTdjFUOGZBaG1XWVJGaVpFMG9WcjVraGM4aU5pMENXWWU1RkU?oc=5",
-      "source": "AI Weekly",
-      "topic": "openai",
-      "publishedAt": "2026-12-30T06:32:56Z",
-      "readTimeMinutes": 3,
-      "summary": "AI Weekly covers a new development in the OpenAI ecosystem: OpenAI Foundation Hits $1B Grant Goal Early With 200+ Recipients. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "eeaaecbc69f7",
-      "title": "Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yMWhoX2Ryd0EtMDBSWXRfTzZIZHJKWUUxazBTTXJKS0RuaUlfRW95WEdjUThnc0J6N1NYeWMzUDd1VVR4c3ZPd1pfSHlKeEdjODhvbS1EUWROc2lCZ014NVI5M1F6QnNrZ0HSAW9BVV95cUxNdm8wc3R2cEctMGVVX25yMXJmU0FuU1kySWNqZnItOUtkZkV1UVU1bzNqbDJZZE5adTU0aFE5MlFldkJudFl1VXhOV0tBcnJJc2N5LUFpYUI3TGU3bExqVVRDZVZtR2Eyd2hGdW1wY3c?oc=5",
-      "source": "CyberSecurityNews",
+      "id": "b821abc1deec",
+      "title": "Anthropic scrambles to win back trust after Claude app test",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWExLZlctTDc4SUZuUjJfRnBIVmN6M2lBQ1NiX0ZsSFZzclhZWndvTzY4UmE0WGV0VkI1ZUtGU1QxZkxiNEp4dGVMNGVMcHhTcXFSOTNyNTFHN1NSanI0SXdzMVMwYk9wcnVWRmhLaE1HSG85elBTRmxiMy1qckJnWGgyMmRIS2lxZG40?oc=5",
+      "source": "Yahoo Finance Singapore",
       "topic": "claude",
-      "publishedAt": "2026-12-30T05:51:49Z",
+      "publishedAt": "2026-12-30T23:17:00Z",
       "readTimeMinutes": 3,
-      "summary": "CyberSecurityNews covers a new development in the Anthropic Claude ecosystem: Anthropic's Claude Desktop Quietly Scanned Users' PCs for Hardware and Security Details. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
+      "summary": "Yahoo Finance Singapore covers a new development in the Anthropic Claude ecosystem: Anthropic scrambles to win back trust after Claude app test. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
       "tags": [
-        "Pipelines",
-        "Governance"
+        "AI Models"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
     },
     {
-      "id": "31a463706813",
-      "title": "Info Edge confirms cybersecurity incident affecting Jeevansathi and Zwayam platforms",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVWV6ZTFIZHQ0cDAyVDV4RmYtQmR2UlVub3p2ckhSb1hiZXJNSkYzblM3cWtNeWF3dVUtdk43X1ZIMGtpRTVYTnA5bEo2MFVDNFloRFhHVXo1MHduR1ZWWEZxaFJHclM0cE1ETU1IdGotVlVEUWFtUEY2UVFxYnFHR09VVWhlSVRvUWdYWWRMNm5uaHZEbXZPLUo2TWN5QTdFRHRLUHpGTFd4aDM1cE10RllFekcxNmZKLVVDWDYyc21tLWFyQS0wdm5FeEdEZ9IB0wFBVV95cUxNdEVrM09BSkFPN3h2d2g2TFVuc2RTRk9kb2hWdW5Fd201UHJFdS1qWXhMMWJwN0JoLTRpektDaEc3eVZ2RGJHQmRvbFNnc2xZYUYybWxXQUFpQ0VYY01taEV6VzJmNGpZNjVNSVR5YmFibGRaOU5XT2trLWQ0aFlmak9MYXBjcFNieXRXbkJPU1ltQVdGaHRGdXBWOFBnT0JZaThCSlc5VzdzTjNEc0tzVUx1WGxEM1c4ZnRJSVFQNndmd2Z3bkphaDJBTnRTejBpQTZJ?oc=5",
-      "source": "TechGig",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T05:28:05Z",
+      "id": "a01d919f9438",
+      "title": "OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNLThRZ0NoZndwdXdtNWJESmMzTlg2cnJDa2d2SnhGNmI2RVZ3ald1YnRldzdNdkxLa3lvODNwQ005NnMwZldpRlJaZ0wzUklzLTlaV0dycldLUUQ2ZTY0TTAtbWc5Q1ZlQnFZTU15SGZEV0RsTm1HZXV1M1BMTkNvdF82bmNYVU9hYWFhZ1JUcG9GdXpFbG8tR1F5VGE0akpFbDQ2bw?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "openai",
+      "publishedAt": "2026-12-30T23:09:28Z",
       "readTimeMinutes": 3,
-      "summary": "TechGig covers a new development in the Data Eng Blogs ecosystem: Info Edge confirms cybersecurity incident affecting Jeevansathi and Zwayam platforms. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
+      "summary": "Yahoo Finance covers a new development in the OpenAI ecosystem: OpenAI Reportedly Weighs ‘Full Vertical Integration’ As AI Reshapes Silicon and Data Centers. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
       "tags": [
-        "Governance"
+        "AI Models"
       ],
-      "interconnectionIds": [
-        "conn-5-enterprise-data-cloud"
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "a78175443f22",
+      "title": "Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxORGd4LXFhSDd4R2JmLWV5SnBNUjUxeEtIMDFwZWVudDQ3OGpjRHh5WjdhSUlIR2gybkd5UW10V1VmSUYya1JxVVJORFB4Wkdaa0xkYXdoTjAxSldCRUdmT1l3UFZZMWZVSWszdy1NVWdVYWdnaFNISmtCdzdQRzJuNXFpRDNfVVMxMkp3dFVRRDBUdEs3ZWk0eVlIRlpuanBYNTRWMUgxTVltY1RVQWFoS0Y1cmxsdlUxMDNBblhkZ0VNQXNwYUE?oc=5",
+      "source": "24/7 Wall St.",
+      "topic": "openai",
+      "publishedAt": "2026-12-30T22:18:00Z",
+      "readTimeMinutes": 3,
+      "summary": "24/7 Wall St. covers a new development in the OpenAI ecosystem: Chainlink or Dogecoin: ChatGPT Predicts Which Could Gain More by 2031. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
       ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "b41bef6e775b",
+      "title": "Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWkFCTHFuNks0OVY4XzU1YWJOOF92SklhN0gxY180UUV0ZFVXa1U2Nk1CTHBTUFgtckQ2Ti1uUFFaR3NEaDcxczBsWXhuRUQwcWVwaWxzaVlaaUZha2V4d2VFc0t4OEtIUFhOeXV6d00wbTlrbzBNUW9qZlpnQXhvSkxueXFpSS1wN2JpUGs0VWdZdw?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "openai",
+      "publishedAt": "2026-12-30T22:07:39Z",
+      "readTimeMinutes": 3,
+      "summary": "Yahoo Finance covers a new development in the OpenAI ecosystem: Oracle Could Borrow $15.7 Billion at 5.5% for OpenAI's Chips. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "ed6f7d729c7e",
+      "title": "Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQWUFDT2doVlhySEdsZlpicmUzY2hiZTZRT3gtLVlIejU5ZlJNaW5TRUVyUWMtM01TNFN0TWJoajdjSU9pQ1hXc250aUI3NGZCcWM2OGI4M1N0ZGJvdnd2eXBjQjd2R0VWQTQzRUpTRHdEcUZpbzd5QjJQTGkxbUJVaw?oc=5",
+      "source": "Yahoo Finance",
+      "topic": "openai",
+      "publishedAt": "2026-12-30T22:05:00Z",
+      "readTimeMinutes": 3,
+      "summary": "Yahoo Finance covers a new development in the OpenAI ecosystem: Hydra Host co-founder thinks OpenAI Jalapeno chip unlikely to dent Nvidia's lead. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Tracks frontier capabilities and API shifts that influence enterprise AI architecture and model routing.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "8652f6dc446c",
+      "title": "BrightSpring Advances Healthcare Quality",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQak1IZ0hJbWlpaXdZMDhUcXdHVF9waXBucTFCaUQzdVVNMVJaeTFiV1RsR1NXejNZckZtY1ZZWmY1b1d1c0NqcmgyMUtwWUs5VlBqSVZrZzJXUEg4d1ozYWVseG1sc0FMVkNUQTFKdlc3UmIzU3VIbXpIVnFiejg?oc=5",
+      "source": "Databricks",
+      "topic": "databricks",
+      "publishedAt": "2026-12-30T21:57:45Z",
+      "readTimeMinutes": 3,
+      "summary": "Databricks covers a new development in the Databricks ecosystem: BrightSpring Advances Healthcare Quality. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
+      "tags": [
+        "Lakehouse"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c5ac87ee0611",
+      "title": "Top Stock Reports for Snowflake, Howmet & UPS",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1pUy1RMERtTjBkbGFVSWp5aDJQdFZBRjlrU2hfdHR5Wk5lRF9tZHdSRVRucS10OGhxTnFpOFBhV05uUEFmX2JSRzV3SVJIZkEyMzVpX3l5aEhaN01IQ29JQzFLWlVDYWk5T1cxeVIxUEZaQjZNOEFKQVRB?oc=5",
+      "source": "Nasdaq",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T20:59:00Z",
+      "readTimeMinutes": 3,
+      "summary": "Nasdaq covers a new development in the Snowflake ecosystem: Top Stock Reports for Snowflake, Howmet & UPS. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "23b16048ec08",
+      "title": "Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRF81aGU5d2Njb0hPdkRza2VhUDUzLWgwRzJsRUN5Z0FtcFZtaTVPeFZWamxXSE1peHVFUjdOVy1HWUsybzYwdEprWEFHWE9CQmJBVVhGLVVXU2lHbWNLSWs4ajAxWG42SFhXQ3hQS0YwYjByN21SWWlVYkVQU2pHOVdsUU1MdVA4ZnVidTY1WHFmeGNjUGl3SE5CdXJFQkd2ZkJYMTc3TXpkb1JuREV2UFZvODN0SHM1aHpMVXhsa2Q?oc=5",
+      "source": "Bloomberg.com",
+      "topic": "claude",
+      "publishedAt": "2026-12-30T20:49:05Z",
+      "readTimeMinutes": 3,
+      "summary": "Bloomberg.com covers a new development in the Anthropic Claude ecosystem: Elon Musk Says SpaceX’s Anthropic Access Restored After Dispute. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "729ee3bfa107",
+      "title": "Governed Automation with AI Agents in Snowflake",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOb3dUTkhBODJUTXU1VU1tVURoZ2JPNHZJZDczaUt3VDlFVnlIN29jRllDeHV0RjljSV9XdC04Vm5IWUZYaGpPZ05DZllicm01QnY0aUZjN2JnVTZTTUg2NV9mV0k0cC1IMDFTTW9xcEIyT0FBQl9pd3JNeUFSZG1pNzJYRUVRSWlrMndXV3Q3d1d4R0gteG03N3JKd0c1b0MyQ19Ea3NtbWtlMS1td3paVmxxTko2MkVHdWc?oc=5",
+      "source": "Snowflake",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T20:41:05Z",
+      "readTimeMinutes": 3,
+      "summary": "Governed Automation with AI Agents in Snowflake Snowflake.",
+      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
+      "tags": [
+        "Agents"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "dff5776d9189",
+      "title": "SpaceX Skids After Report That Staff Cut Off From Anthropic Models",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYzZ4MWVHbDZPUTdqRUxWVVR4Q2xPWFFUUmZPRnJoRWJfQVU3bjQ2RDVmcXNtem93SFdMZ1I1eUM3emQ3Z2w4RnZOaHc0TGxGZEg3aUZhSnBSVHEtbUtxOUREZ1lTWGVYSGQxRGkwUk14UldFcU1McTRDT2hMSlY5RW9WTU9qZHRN?oc=5",
+      "source": "Investor's Business Daily",
+      "topic": "claude",
+      "publishedAt": "2026-12-30T20:34:00Z",
+      "readTimeMinutes": 3,
+      "summary": "Investor's Business Daily covers a new development in the Anthropic Claude ecosystem: SpaceX Skids After Report That Staff Cut Off From Anthropic Models. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "91f1be81d65f",
+      "title": "Should You Forget Anthropic and Buy Nvidia Instead?",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYzBWX1FlNUhXYzVVVnZiVUktbi1qMlQzeGtMVTFlWGNpdHlmR3RkY1JRQ1Z3YXBDVTl3Y0FPSkJnLXpiY1J5S0lPT095c0c3RWs2NlVma3pHN25kYi1KNlJiU1plQ0NaQW1GbWhkQUZJNW5sVWJGc2JleTZwb2hIb1FsWDd1Sk1yc3Y2U1RmeHhUalpta3prUQ?oc=5",
+      "source": "The Motley Fool",
+      "topic": "claude",
+      "publishedAt": "2026-12-30T20:14:02Z",
+      "readTimeMinutes": 3,
+      "summary": "The Motley Fool covers a new development in the Anthropic Claude ecosystem: Should You Forget Anthropic and Buy Nvidia Instead?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
+      "tags": [
+        "AI Models"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "c6293ae054a3",
+      "title": "Technical Analysis of Intelligent Programming Models in 2025: From Interaction Design to Engineering Implementation",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9xaHNIbk9LT0NYWFJqNmtvWnBIbmNNWlJHUnowQ2RkMlhtSlZuVkRSQ2dZZDJtV3l4bjdIXzRTZHJ4bG00R2pkVkRmMUpLaERvWEFpZWdNRQ?oc=5",
+      "source": "Baidu AI Cloud",
+      "topic": "graph",
+      "publishedAt": "2026-12-30T19:54:58Z",
+      "readTimeMinutes": 3,
+      "summary": "Baidu AI Cloud covers a new development in the Neo4j & Graph ecosystem: Technical Analysis of Intelligent Programming Models in 2025: From Interaction Design to Engineering Implementation. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
+      "tags": [
+        "Knowledge Graphs"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "46f0d07530c3",
+      "title": "SNOW: SEC Form 144 filed by Snowflake Inc.",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOUmdMU2EtcFc5SHptSEtFenVfYW5wM2hESVY3WkVndFhlY25PYUQ3VFhubFBHdDBpS2hVYUJnZXctVnNkeVM2Q01TbG02T0pEaFlVNTNvVEUxcE5uM3FSbkRWQUVYOXNicl9yWEpTbklwTVhjN2hrdWRtZlpkWEQ4ZzBMaFc?oc=5",
+      "source": "Quantisnow",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T17:40:13Z",
+      "readTimeMinutes": 3,
+      "summary": "Quantisnow covers a new development in the Snowflake ecosystem: SNOW: SEC Form 144 filed by Snowflake Inc. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "55c325703c35",
+      "title": "Snowflake Stock Jumps: What's Going On?",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYk9URmJ5YnJuWFFUeVBTTHAyQjNpMDN0cHNOcG53a3Z1c1pVSDVDd3BFZVVUYm45MWoySWJBRjRYY0lLQ0lfUzZqYjdZZTMtM19ZMVlfNW9ycU1VcFNDVWNkMzRxVUtMdGVXOTJNN2NIQjJDM3V2anNMVWp5a0RjWEFlbTBhV0Vwbi05SEhFSVdPbHRtS25sUkdDd2Jodw?oc=5",
+      "source": "Benzinga",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T16:36:16Z",
+      "readTimeMinutes": 3,
+      "summary": "Benzinga covers a new development in the Snowflake ecosystem: Snowflake Stock Jumps: What's Going On?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "040bda3c961f",
+      "title": "Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQakZuUlRvd1JTM3RlYVM5R3FnU3dMTl94bDlZQk8xa1F6VUNxRTMyVEp0YmxrTHFzdk1QR2M3X1VtcGtnSmFWWkdDRjBiNWR2bExpVy16WlVlS1pERW9YMlBpZ2pYa0htemJjU085YlFXYnR1NHVCU1gtV1hQa3hsNEJ5N3poeXBqRk9lYlI0UlA5LXlGTjRFbDFMTGpNTXdwWmc1VlFLVHE2bUkyS29taUpaN0h6QzZZbnNNZA?oc=5",
+      "source": "24/7 Wall St.",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T16:33:00Z",
+      "readTimeMinutes": 3,
+      "summary": "24/7 Wall St. covers a new development in the Snowflake ecosystem: Snowflake Was Left for Dead. Now It’s Up 40% in 2026, and Our Model Sees 46% More. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "a18950bfb207",
+      "title": "Amazon Neptune re:Invent 2026 recap",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9rMFQ5bWZGTjJKdVdCV2ZGSktEMlFkLWQ3YVhsVHppbjdKZThPdGpHVGVlUHQxaWxLUTFRYXZfajIwaXk4d3V1N2dqb2M5b0tFcTlrc1RDbmxWUXZhc1dUemJidTMta0VhMXdmdi1mSkVGc004OWFKWFBQWk9NUQ?oc=5",
+      "source": "Amazon Web Services",
+      "topic": "graph",
+      "publishedAt": "2026-12-30T16:09:44Z",
+      "readTimeMinutes": 3,
+      "summary": "Amazon Web Services covers a new development in the Neo4j & Graph ecosystem: Amazon Neptune re:Invent 2026 recap. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
+      "tags": [
+        "Knowledge Graphs"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "fcc3040f422a",
+      "title": "WhisperCare AI | Top AI-Powered Healthcare Workflow Automation Solutio",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBqSDR0aGZOcmZJc2dSOVpBX2d6R29GNjBqaE1seGRDbkgyTnVjYWFFR0ZZcGgtZ0JLMDAzRW8tcDJNaXB2bFd6Mm5RZUEwZ1lhS0xqS1g3LVJOSkJPQV9aSnJ0dzBQZGla?oc=5",
+      "source": "Healthcare Tech Outlook",
+      "topic": "graph",
+      "publishedAt": "2026-12-30T15:38:37Z",
+      "readTimeMinutes": 3,
+      "summary": "Healthcare Tech Outlook covers a new development in the Neo4j & Graph ecosystem: WhisperCare AI | Top AI-Powered Healthcare Workflow Automation Solutio. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
+      "tags": [
+        "Knowledge Graphs"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "b71747be2d05",
+      "title": "Coforge launches AI solution for faster insurance product launches",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNVUZhWTBKUzJZSVVPYTNyZ2FLcUR3V2xGamU5UzNTNF9EZGlxdDZubHB4cFlBellWRGJfYlY3dWI0dE44Q0dvM2MyZy1zeTJLV2gzWmRwMVhzaW9HclRuUnRldXc1SEw5SW5HRzl5S3ZoUUhBWnBMMkcxYlNSZmYxUDJPZlVPRTNhNjhvNHBxZy1TX1VDOXF4aHhwcE5yMUJJWk9xZjlnZmtkaW9jSEZvcXhoRU0?oc=5",
+      "source": "NewsBytes",
+      "topic": "graph",
+      "publishedAt": "2026-12-30T15:03:13Z",
+      "readTimeMinutes": 3,
+      "summary": "NewsBytes covers a new development in the Neo4j & Graph ecosystem: Coforge launches AI solution for faster insurance product launches. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
+      "tags": [
+        "Knowledge Graphs"
+      ],
+      "interconnectionIds": [],
+      "aiEnriched": false
+    },
+    {
+      "id": "a8e7c27e27c3",
+      "title": "Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTFdMTEtUUXRtZjhESHJuQS1oRWF3bW1zMUdhOUJsLWFzeDdRbENteDE3dDdhanJzZUZpMk9weU50ZDlURkQ3bVFEcTdNNFhFcGVtTUpJOEJobUNabTBkemRLRmY1RTE0a2t6anFfNXByU25KblNEbmVHOS1Na0hhTnE0NXdSTGVRRDV0QXh2cElPUE4wcG9WVS1RWXhJemVHenZkOHh3Zkw5aWw5cENnbEU1Wl92bjZqSXFPdg?oc=5",
+      "source": "TradingView",
+      "topic": "snowflake",
+      "publishedAt": "2026-12-30T14:18:00Z",
+      "readTimeMinutes": 3,
+      "summary": "TradingView covers a new development in the Snowflake ecosystem: Snowflake's Product Revenues Accelerate: Can It Outpace AVGO & ORCL?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "tags": [
+        "Data Cloud"
+      ],
+      "interconnectionIds": [],
       "aiEnriched": false
     },
     {
@@ -558,172 +1039,6 @@
       "aiEnriched": false
     },
     {
-      "id": "d629f7afc0e5",
-      "title": "Customer Analytics - Enterprise Data and AI",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Lb2ZCZThOZ2pFN3J6cDU5dGFIS042UUVtWV9JSFRZOXpZWXBRNWN5eDhfWEVLeW1Tbl82Mi05bTlWd0hyQ3VtTjR1T1FEWGM?oc=5",
-      "source": "yespress.io",
-      "topic": "data-eng",
-      "publishedAt": "2026-12-30T04:51:58Z",
-      "readTimeMinutes": 3,
-      "summary": "yespress.io covers a new development in the Data Eng Blogs ecosystem: Customer Analytics - Enterprise Data and AI. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Offers hands-on engineering perspective on data architecture, open standards, and day-to-day pipeline craft.",
-      "tags": [
-        "SQL & BI"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "e30f41dd2f95",
-      "title": "Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBHb3RLeEtQOWM2a3RuNmhIT0VkWDFlbHlBc0lXbG1EV2JFOGNrNGk0VWR0Z1cyRzZQcUJLcDBnaGxkSmhiUVdPNDhUUDhxbnQwdXZOakt0U0dBSlk3dzV3NmZOQ3pseUQ3ckhSRWdCT0xZZnNHY3hV?oc=5",
-      "source": "BeInCrypto",
-      "topic": "claude",
-      "publishedAt": "2026-12-30T04:28:38Z",
-      "readTimeMinutes": 3,
-      "summary": "BeInCrypto covers a new development in the Anthropic Claude ecosystem: Claude Users Are Canceling in Anger, but Anthropic Investors Are Not Selling. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "0505cba573ec",
-      "title": "Claude Desktop privacy backlash tests Anthropic’s safety pitch",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1UDNNV2FyQXFsblQyQkp1TWRDNzk3TWMwejdkQTE4NTV5VUdocXA3RmI3Zm40SlZmQndGM0pzU3llejNueFdqTm5JazRBWFh3UEU5YW90bUw4UnNhbjJrcjN5aTdFY3ExWkJjVGhJeE9aNnZieGZ2a3pR0gF_QVVfeXFMTlczd1BydEMxNl9NU0JkOHU2al83RmVlNXFVNUJCTnAzcDdzaU9UWWpMdEo1ZTloMlh0UUg5MHdnTGxDeXdRWlREbU40d1p3Z0JoQlgydWxLdlhHQzNGQXYwWV93Q25ISGhEeGE0Uk5MS0QzOUpROXAzZ1RsUEpuMA?oc=5",
-      "source": "CNBC",
-      "topic": "claude",
-      "publishedAt": "2026-12-30T03:26:00Z",
-      "readTimeMinutes": 3,
-      "summary": "CNBC covers a new development in the Anthropic Claude ecosystem: Claude Desktop privacy backlash tests Anthropic’s safety pitch. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
-      "tags": [
-        "Governance"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "403b1e0d9f05",
-      "title": "Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONnY0anRmeElHMW1sY0F3Z3k4Y2l3aUZlNi1ialQ3TTBPMzBEQ0g5aTlrb0dtakozQ3RrV1dQR1R6ZmY3TEtSdTlGY2pYclVIdVlGdEhuWURabzRRM0h4bW1pN3VqdUhFYi1VWFlpSnhHQ2ZkZGRRVjFPeTBlZVU2NHdCZnI3ZUtyWV90QzM4SldOQVF0ZkxZbEp3?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "claude",
-      "publishedAt": "2026-12-30T02:26:53Z",
-      "readTimeMinutes": 3,
-      "summary": "Yahoo Finance covers a new development in the Anthropic Claude ecosystem: Anthropic (ANT) Stock Fair Value Rises As Analysts Back Enterprise AI Growth. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "2e3587f89715",
-      "title": "Quoting Amos Wenger",
-      "url": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
-      "source": "Simon Willison",
-      "topic": "claude",
-      "publishedAt": "2026-12-30T01:19:23Z",
-      "readTimeMinutes": 3,
-      "summary": "I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "4de0358b758e",
-      "title": "Anthropic’s New Data Policy for Opus Model Sparks Backlash",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONThXaVNlTFJjdFdwazBVREg5Z0J6c0ZIYUVMLTcwdVh1MzRFUlpTRkRsSmdqNldJUXI2YnJIdDJUb1dnRVdMQTcwRWhyTS1JejREeXNELVpmdWNxMzJJNE1qUGMzR043RUk2bmljdzJ1Y3JLekFlVERhc0xaWUtrUTA1Rk56dzRtMUdLVEdMTXpmazAzN3kzenRlTUVXbWVqSzhXLURNNVZCbVU?oc=5",
-      "source": "The Information",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T22:48:00Z",
-      "readTimeMinutes": 3,
-      "summary": "The Information covers a new development in the Anthropic Claude ecosystem: Anthropic’s New Data Policy for Opus Model Sparks Backlash. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Directly relevant to pipeline reliability, compute efficiency, and latency budgets in modern data stacks.",
-      "tags": [
-        "Spark"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "358ad66ac86e",
-      "title": "Anthropic collected Claude user data. Should you worry?",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUdzc0tzak9fSFQ0RVN1QnBxUG9RN0YxT1hUMzVsUGtORzA5S2Zva2l2RVBnZ1Awc2wtQ0xIY3NfcFo4c0txZGtuR2FIVjdhM1M5SFZjTGhfWVdJQmpfVGprT1VfMC1wMXhfTzN3Vjc1S29fM0YyV191dTF6M3ZtcW5Rbk03c3liRDZIaGw0QS1xU2pMMURaXzN6X2RDM3pvTWdmaHNfSURWUWxrdUE?oc=5",
-      "source": "USA Today",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T22:09:00Z",
-      "readTimeMinutes": 3,
-      "summary": "USA Today covers a new development in the Anthropic Claude ecosystem: Anthropic collected Claude user data. Should you worry?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "f1b89ca3b343",
-      "title": "Anthropic turns off cybersecurity test after AI scanned users’ desktops",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNY0k1SUFYZ1VfYmFJaTB2bW5oWVYzcUZIRzVFcjdxaTZmYU8tLUluckJpQTl2Z0wzUzZib1RJdFprYWI4bms1UEFQak5UQjk0TEVQa3ZqNnFaM0hVZUUzS1BNMkNDSW84eXFWeEZuODdHbjZLaHM2UExrTVVMZW5ZUXhyV2ROeTFiSndsT2RhdUVpY2paS2Y3NkVPRVN0VDJPcmJr?oc=5",
-      "source": "The Guardian",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T21:57:00Z",
-      "readTimeMinutes": 3,
-      "summary": "The Guardian covers a new development in the Anthropic Claude ecosystem: Anthropic turns off cybersecurity test after AI scanned users’ desktops. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
-      "tags": [
-        "Governance"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "ae3e77af4501",
-      "title": "Would Warren Buffett Buy Anthropic Right Now?",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPQ3VpNkVydWp2dWxZUXdLc2NvZFVNd3hfOWNSY2w3VFBhXzBIcXprMm5NWE9WaUZkM1V5MmtJS0U1Tl9GVFFndmFMVjlxWkdFdlFPWS1RdVc2OUVGVEtmZmRtUU5CTE00T0poMGtrLWpvX21tS1M4d08tb3BWeTlodWRUNnZROXVZUV9JQUg1UXk?oc=5",
-      "source": "The Motley Fool",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T21:30:02Z",
-      "readTimeMinutes": 3,
-      "summary": "The Motley Fool covers a new development in the Anthropic Claude ecosystem: Would Warren Buffett Buy Anthropic Right Now?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "b43fb694a889",
-      "title": "Datasette video advent calendar retrospective",
-      "url": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
-      "source": "Simon Willison",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T20:24:35Z",
-      "readTimeMinutes": 6,
-      "summary": "From December 1st to 25th I published a short daily video illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3.",
-      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
-      "tags": [
-        "Agents",
-        "RAG",
-        "SQL & BI",
-        "Pipelines"
-      ],
-      "interconnectionIds": [
-        "conn-1-agents-mcp",
-        "conn-3-graphrag-knowledge-graphs"
-      ],
-      "aiEnriched": false
-    },
-    {
       "id": "3de04962d98d",
       "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
       "url": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
@@ -738,24 +1053,8 @@
         "SQL & BI"
       ],
       "interconnectionIds": [
-        "conn-2-lakehouse-iceberg"
+        "conn-5-enterprise-data-cloud"
       ],
-      "aiEnriched": false
-    },
-    {
-      "id": "a879297a258c",
-      "title": "Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNUZxR0tIUnZTUzJSSDhqdnN2WDhPaGN2cEYtUkdGQzhrc0s4Tnpoc2hzSkpOLWdSd0NCU3Uxckw0cVBDbll1c3ppM0dtakN2ZGxWQTdIaG9ZU1R0c0RxRExxbl9ZQzBibkdtcG9CY2FPNHdKZ3pWSDFNWXdpMmthSmxQT2o4MFNmMkZqMUNDbFdraEEyaF94bVRjV0pwbzBuVXlFZmFpeUtpWlpEOW1qNEZMTGQ?oc=5",
-      "source": "Nasdaq",
-      "topic": "claude",
-      "publishedAt": "2026-12-29T18:23:00Z",
-      "readTimeMinutes": 3,
-      "summary": "Nasdaq covers a new development in the Anthropic Claude ecosystem: Could Anthropic Stock Hit $1,000 in 2027? Here's What One Expert Says, and What the Math Shows. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Relevant for engineering teams evaluating Anthropic models for coding, reasoning, and agentic workflows.",
-      "tags": [
-        "AI Models"
-      ],
-      "interconnectionIds": [],
       "aiEnriched": false
     },
     {
@@ -775,54 +1074,6 @@
       "aiEnriched": false
     },
     {
-      "id": "81ff926a8170",
-      "title": "Snowflake Was “Left for Dead.” Now It’s Growing 45% on $7 Billion. Time to Buy?",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObE1Xb1ZNMkZJU3BjUEEycVBzbXpzeEtlNkZLNnJqRXZoeVNfb3JfeEd5OVhVUEFjZjJfZlIxWndBcDMySW5kX2otSmZ2TFdLU3lzeUxTa3E2V0o4emFsXzRIVjJfekVUQnl3bFpsMFdIYzVLU0ZaTWcwRFN1dkZ3cldqRndyeEQ4Uk1DNTFoNGZ5SkZ2cm01WWltcEw4aEE?oc=5",
-      "source": "TIKR.com",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T16:23:57Z",
-      "readTimeMinutes": 3,
-      "summary": "TIKR.com covers a new development in the Snowflake ecosystem: Snowflake Was “Left for Dead.” Now It’s Growing 45% on $7 Billion. Time to Buy?. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "50b0ee2f67ba",
-      "title": "Snowflake (SNOW) Gained from Accelerated Product Revenue Growth",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVZUOWFfRUlkZ0JBdGtfYXg3TW02eGRUWXA0bGZGYXI1aFV2TVltRmhUZFA3aHJlcFByUlhyUGdtMEhON2JCYnlnNjlYa3R0aEtCSmFjaEpiZldnZGxfTGRSNkQxOXlpOXZaSVJhamRsLUE1Zm9HZFRzdXQ5T0c5QzN4NTFCcjZXa1FKUjRFaGdRMjdGMENCZnU4aFNFb2hVcUdxSEZjUFVaUQ?oc=5",
-      "source": "Yahoo Finance",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T16:12:57Z",
-      "readTimeMinutes": 3,
-      "summary": "Yahoo Finance covers a new development in the Snowflake ecosystem: Snowflake (SNOW) Gained from Accelerated Product Revenue Growth. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "9d8d7fddca4c",
-      "title": "Artemis retires crypto data services as Token Terminal takes over",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNazJmTHM5VEs1c2hQb3E2WTd5bkNqQXdqOF9kS0YzenRGQVRnN3F1SF8tRnpCMm5mV2NqUVFURUs5OWpKOUxaVC1aU2tsWTJUSl9mckFVMEozeHRKNXNLVHpPeVhsMEk4THZPT2tIQTdfWDNVOWhRemVtQTJua3pQag?oc=5",
-      "source": "Cryptopolitan",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T16:05:03Z",
-      "readTimeMinutes": 3,
-      "summary": "Cryptopolitan covers a new development in the Snowflake ecosystem: Artemis retires crypto data services as Token Terminal takes over. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
       "id": "d2296b690e64",
       "title": "Databricks introduces Agent Memory beta—and gives agents a “dreaming” pipeline",
       "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBZbHVabE9QM1FSWS1jODdHZ2ktN2YyanUtVXJieTR2WnY4WHZYWFVwZmpmVVNyRGVLdkZ4dWZ5RG4xdw?oc=5",
@@ -837,41 +1088,8 @@
         "Pipelines"
       ],
       "interconnectionIds": [
-        "conn-1-agents-mcp",
         "conn-3-graphrag-knowledge-graphs"
       ],
-      "aiEnriched": false
-    },
-    {
-      "id": "46e7318a2825",
-      "title": "Clay Enterprise vs Freckle Enterprise in 2027: SSO, RBAC, Snowflake, and contract terms compared",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUFDX3BtWHNSbXVGZHhrRnR6VlRLOGdaX0hwdXpTRVlqZlBWLUM5YzNXd2dTanFrSUhFZUdrR1RQVnk4aG9YRTFzT0RfamlFRHBPX3g1QUlyNjFLTi1HLXJCeDFGTEtFOGpOMUg3TElWdm80TnhCMENUT0VQTFFyc1E1OWJwVi1oQjRETFhVLWEwZ2FPODFkWGZDMkFPQVdZVzVwV01YM2dnQmtKLUk4WTJfN3BHRWY3c1Q1c3N2a2I1Mzg?oc=5",
-      "source": "London Business News",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T15:43:17Z",
-      "readTimeMinutes": 3,
-      "summary": "London Business News covers a new development in the Snowflake ecosystem: Clay Enterprise vs Freckle Enterprise in 2027: SSO, RBAC, Snowflake, and contract terms compared. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "9abb6636b745",
-      "title": "Hacker Linked to Ticketmaster Snowflake Breach Pleads Guilty in 165-Company Attack",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPdGJiLWpwS2RrN0oyNDhmWDZ4YTg5c2FyMmlkelFiVDhINDVhLUNqWFZ2ODhPaS1IbkxOdmNxaTlGazhnNVA3MFVkU0tRUzROR3IwQTBfNjVscHZDa1lXbWZna2FrVExLOFVzbWRwel9HOTRBaDExOGZ6dmI1YlJNMDdQNVcxS2l2UTkyVjAtenpOYl9kTHJMb2Z3TzRMTUxiV2ZnOGIzSmxOWXh4SENuWlBia1phb2U1dHc?oc=5",
-      "source": "TicketNews",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T15:14:29Z",
-      "readTimeMinutes": 3,
-      "summary": "TicketNews covers a new development in the Snowflake ecosystem: Hacker Linked to Ticketmaster Snowflake Breach Pleads Guilty in 165-Company Attack. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
       "aiEnriched": false
     },
     {
@@ -918,22 +1136,6 @@
       "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
       "tags": [
         "Lakehouse"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "6f2ed4366e58",
-      "title": "What's Going on With Snowflake Stock on Tuesday? - Snowflake (NYSE:SNOW)",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLXZlbWZmYm03TTU0UGx4WUFsNl8ySHpJVTJiNkRvX2pXOGk1VmczSW9jOVo5YUJ4NmlXNGpjSG0zWWM4Q0xKRWVqbmJjRHVHeUVLTkhqUi1ERmZXRGNPZEFyMGRFeEFRVlZvclJHcFZaSnZhSGgxLW9Ld2JjMFZMRGNxUUoxQkNocV9OSmo1ZWdLRTRMQXRLM2pTZS04RzJ5Yy1pejd1X0VPVWc?oc=5",
-      "source": "Benzinga",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T14:14:17Z",
-      "readTimeMinutes": 3,
-      "summary": "Benzinga covers a new development in the Snowflake ecosystem: What's Going on With Snowflake Stock on Tuesday? - Snowflake (NYSE:SNOW). Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
@@ -1022,33 +1224,17 @@
       "aiEnriched": false
     },
     {
-      "id": "e73770e06af8",
-      "title": "Neon Nearly Doubles the Speed of Fraud Lookups with Snowflake ML",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1tNlpxbEctQTZjTTBtMUtxRGdVWFRTN0NKVXpqWDBNVElDbnNDU3FzUVRHbVM0NnhMWFMtemE3WFdEdGtDQ0F6ZngtUkYteVJNOS1TYmFodEpXUVlDQnRnQmZ4Vm1VejZsS3NLWk53UkI0TmRSNUJ1Nw?oc=5",
-      "source": "Snowflake",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T05:16:08Z",
+      "id": "cb76e08ecab3",
+      "title": "Persistent Earns Databricks Brickbuilder Specialization for BFSI",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPY05PTFhIRktfSUY5ZTJDMXRhTklOWDVMTDFjc0ZpVlBNSUZ6UUlBeTFPdFpQRkpzazQyUUpib2NaUXIxU1kxczBxcVBDVGhldWN6dUZXNnl6VDRsZC1fZzFuQVZCLTNBbGJuSUNQS1B5SWNlR1hkWXgwWmRkaE8yVFNRWnRMLWFzQU9hY3ZkeU44QXM0WUlmWVBDcWM0dWFncDVTcTVxTlF0LTlpX1VpUEFJY3Z4UQ?oc=5",
+      "source": "https://www.fintechbiznews.com/",
+      "topic": "databricks",
+      "publishedAt": "2026-12-29T02:20:58Z",
       "readTimeMinutes": 3,
-      "summary": "Neon Nearly Doubles the Speed of Fraud Lookups with Snowflake ML Snowflake.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
+      "summary": "https://www.fintechbiznews.com/ covers a new development in the Databricks ecosystem: Persistent Earns Databricks Brickbuilder Specialization for BFSI. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
+      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
       "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "fcadb72ac6a6",
-      "title": "MSCI CEO on Why His Company Offers About 250,000 Different Indexes",
-      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNNnFaQXpUSWlNOVo2YVNSWDdPc1dqeVlvZjVhZU1xZDZjTktpamhocDFiUlRmRnk0WjlQQkdZd3RHTk4xazVZVkV6cVJPVXh3bGxaRlM3aE54NEZGOGVmRVNwTGZpcXNsTy1nWUFiX3g5ZlA3TnFtaFlONWN0QzZuVUhXTnF1anBYTkNvMUVwOW9GMFhPUEVuMXJPMWxpY0ExbmJrT2F4aGIzYm5XajJXZlFob1ZqVFM5TnhtcGFZbVI0cWVaazl3al9ISWxMWHFxUV8xZ04xR19DSFRxLVE1SmhUQVl2TUFNaDZ4SUdJOVZPd2NuckFnTjV0TTNHWkZXYkFDUUd3?oc=5",
-      "source": "Barron's",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T03:30:30Z",
-      "readTimeMinutes": 3,
-      "summary": "Barron's covers a new development in the Snowflake ecosystem: MSCI CEO on Why His Company Offers About 250,000 Different Indexes. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
+        "Lakehouse"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
@@ -1083,40 +1269,6 @@
       "whyItMatters": "Shapes enterprise readiness, governance controls, and unit economics when scaling AI workloads.",
       "tags": [
         "Governance"
-      ],
-      "interconnectionIds": [
-        "conn-5-enterprise-data-cloud"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "id": "c32d70c165a4",
-      "title": "Insider Selling: Snowflake (NYSE:SNOW) SVP Sells $1,646,848.00 in Stock",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZWo1bzB2ZjR5ZlBCd2tNd1VfcnRWWjlNYUpMM3EwTFhkTXYtVEJDeHlHY1owTDNiekJwejl4dHdzams4bUhvUmdydXlQeThyTDY3OS1YWGhCRlRoaEtHZ0l4QlhDbkRnX2pZbVp6X24xV2tPaFlDVmhHbWVGZ0dUZ0d4eVN1eHJCY1RrcVBBVHNlbDliZ2ZSZ242amMwekRFZDRuYXFJNnE5Nktmd240UEVJZWFGM2NRUlRnTVl2akY4clZ3?oc=5",
-      "source": "MarketBeat",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T00:12:02Z",
-      "readTimeMinutes": 3,
-      "summary": "MarketBeat covers a new development in the Snowflake ecosystem: Insider Selling: Snowflake (NYSE:SNOW) SVP Sells $1,646,848.00 in Stock. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "aca72275a555",
-      "title": "Snowflake (NYSE:SNOW) CAO Emily Ho Sells 4,616 Shares of Company Stock",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPVFVJSmpfTFVkMXpka3ByNUhYWllTbGc0T3ZHNlhrcHMtWFZhUk9jcUVTWG9iRV9MeGdQRTFpZDRBMUFJMC1rWHgyd1MzYnZjN1Rvb0JoOWlTc1NXOC1EeUhOcmpwaER2TXdSYVdKaWd2a0VHenR3c1FEVmx1UHFBVnFMb2c1WWVrTm1lYk1sTUlHdnZWTnRqMHF5b2JTUXdLb09KcVlCUEhmTWJsZ1ZzX2tDOHNxWFlPbFN1Q1NIV3dBQUtTOXB1eg?oc=5",
-      "source": "MarketBeat",
-      "topic": "snowflake",
-      "publishedAt": "2026-12-29T00:12:01Z",
-      "readTimeMinutes": 3,
-      "summary": "MarketBeat covers a new development in the Snowflake ecosystem: Snowflake (NYSE:SNOW) CAO Emily Ho Sells 4,616 Shares of Company Stock. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Important for data platform teams evaluating Snowflake Cortex AI, Iceberg support, and warehouse workloads.",
-      "tags": [
-        "Data Cloud"
       ],
       "interconnectionIds": [],
       "aiEnriched": false
@@ -1204,38 +1356,6 @@
       "aiEnriched": false
     },
     {
-      "id": "549503b87a0d",
-      "title": "The Modern CEOs of the Year",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9hUUpWdDB1ZjZ3LThiMUZHc3p2TmxNZ0dlZG9Dci1leEI0WS1DWWxyR19ERTRoN3lkbXZHTkxnYy1KWmtaQlBLSVNxcnNLdWxyd1lsZnFWVFJzT3FiU2JWdktxMHZkMXVCTlRNMGhJOWlQNkozQ2E5d1lxUG8?oc=5",
-      "source": "www.inc.com",
-      "topic": "databricks",
-      "publishedAt": "2026-12-28T11:32:23Z",
-      "readTimeMinutes": 3,
-      "summary": "www.inc.com covers a new development in the Databricks ecosystem: The Modern CEOs of the Year. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
-      "tags": [
-        "Lakehouse"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "dcdafebf06ba",
-      "title": "The AI Insider Funding Pulse",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBiS21WdEFVVGdHZU96ekd4bjZMVHFrZHN4amNkcDBhQUtlLVFueEdMbU1lRF9uY2haMTFNamhnRmMxaW1FUmk3cXJXbmh5RjFmeVlMaE9XbFJvZXdLOFN3SmQ5YWtUZ3VHU0ZVZzFpYmxnX2ZNczE0?oc=5",
-      "source": "AI Insider",
-      "topic": "databricks",
-      "publishedAt": "2026-12-28T09:05:02Z",
-      "readTimeMinutes": 3,
-      "summary": "AI Insider covers a new development in the Databricks ecosystem: The AI Insider Funding Pulse. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
-      "tags": [
-        "Lakehouse"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
       "id": "71e91e4046b3",
       "title": "S/4 Hana Transformation: Brown, Green, or Clean",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9zM2Y4MVRiLXUzR2x2TGZRcWh3dnJiZUZKMUREbTlMTXQ4cDRCZjJKaHFuaUswbnk4TFd2U28xcmNBdmt0YVRjRkZpRWdJZ1BnNE15UllHdEx4Rkkwc2FCOERGeVJzelhJNGVqc043WWNNdzZMc051NmpGVTlfQQ?oc=5",
@@ -1244,56 +1364,6 @@
       "publishedAt": "2026-12-28T09:00:00Z",
       "readTimeMinutes": 3,
       "summary": "E3-Magazin covers a new development in the Neo4j & Graph ecosystem: S/4 Hana Transformation: Brown, Green, or Clean. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
-      "tags": [
-        "Knowledge Graphs"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "4744b14b7d1a",
-      "title": "Knowledge Graphs Help AI Generate More Accurate Olive Oil Smart Contracts",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdjZjcHBrOW1BS2VEbEdJRkNNVzVGVVZkRlpLOGRHd1RGQmk5ZWVWNzI1SGZ1Nkw2cXpHNnAwREF0WU9pdHBoUXk0WWsxVGp0OVlwNm0yUFVNWWlxcHUzbG9kYmsyY0NmTWVibE5SbXJkdFJzMzFaRG5mV3hRQ25kRzUzY0R6MHBXRlRzdlMwYlpwYnNMN09fc3RpN3RSb2s?oc=5",
-      "source": "Bioengineer.org",
-      "topic": "graph",
-      "publishedAt": "2026-12-28T07:21:53Z",
-      "readTimeMinutes": 3,
-      "summary": "Bioengineer.org covers a new development in the Neo4j & Graph ecosystem: Knowledge Graphs Help AI Generate More Accurate Olive Oil Smart Contracts. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Highlights how structured graph context improves retrieval accuracy and explainability over vector-only RAG.",
-      "tags": [
-        "GraphRAG"
-      ],
-      "interconnectionIds": [
-        "conn-3-graphrag-knowledge-graphs"
-      ],
-      "aiEnriched": false
-    },
-    {
-      "id": "60fa7c157fba",
-      "title": "Reliance Unifies 800m Customer Records On Private Cloud",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOamdjUGFlVUd5ZzVVbmNFRktvNnUwaEtNaWdpbFJ4OUR6UDRSVDVaZXdtdTN3MUNMMlpLcW10dVZuWV9nX0Y1Y0pySFdNNVRoQUFzXzNpczdyUlBTTlZPdFZKQmxiYm9RZWM4NURmNmNEcXJkQVFjVHB4VUpzNER2Z0hYYUlBQQ?oc=5",
-      "source": "Retail News Asia",
-      "topic": "databricks",
-      "publishedAt": "2026-12-28T07:00:23Z",
-      "readTimeMinutes": 3,
-      "summary": "Retail News Asia covers a new development in the Databricks ecosystem: Reliance Unifies 800m Customer Records On Private Cloud. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Key for lakehouse architects tracking Databricks compute, governance, and native AI capabilities.",
-      "tags": [
-        "Lakehouse"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "470bde80bc7b",
-      "title": "What this GP learned about starting an AI platform for trainee doctors",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcGs5OUhkeklkWTh1UW02ZHJwanZuSlJYQXZEUlNmeldDOXZtaHd4UlZOOFZWdmpzbGNVUUtxT1RqX3BoemE2VTNjSnNBSl9KMUsyWjNER2Y4SWJkUDF5LTUzNXhtcUo3QndvVmowdTNnS19wb2hyNkV3aXU3WU1EYmRpN3JybEQtRmJ0TlFsYnFKUks1eFFMR05XOVhXNTk0WlNoRjln?oc=5",
-      "source": "The Post NZ",
-      "topic": "graph",
-      "publishedAt": "2026-12-27T15:00:00Z",
-      "readTimeMinutes": 3,
-      "summary": "The Post NZ covers a new development in the Neo4j & Graph ecosystem: What this GP learned about starting an AI platform for trainee doctors. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
       "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
       "tags": [
         "Knowledge Graphs"
@@ -1317,55 +1387,6 @@
       "interconnectionIds": [
         "conn-4-ai-models-reasoning"
       ],
-      "aiEnriched": false
-    },
-    {
-      "id": "22344028a55a",
-      "title": "Microsoft's GraphRAG maps how a company's documents connect, not just where they are",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRngyN2ZGZy1LNGhwcDlwTXQ0eHE0SkgweURlY2lMYnJzbVNtQWRiRnVtcWgxNk1JOGRhcDVFNXE2TlJGWUs1T2hzU25HMGpNMm40dXUwaHJpYktPVzRjYmNtZ0Jtck40eThYb0ZBMmFiSnFLbzF6am5YM0NjVklhbGhoUVdSbHlPNHhPUGFNSlZub0FQalE?oc=5",
-      "source": "CEO Economy",
-      "topic": "graph",
-      "publishedAt": "2026-12-26T06:05:03Z",
-      "readTimeMinutes": 3,
-      "summary": "CEO Economy covers a new development in the Neo4j & Graph ecosystem: Microsoft's GraphRAG maps how a company's documents connect, not just where they are. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Highlights how structured graph context improves retrieval accuracy and explainability over vector-only RAG.",
-      "tags": [
-        "GraphRAG",
-        "RAG"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "ff80646619fb",
-      "title": "💻 Several High-Paying IT Roles Now Hiring in Albuquerque",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMHl4cTV4amJ3cl84MmhudjJmbl9Fam9UQWtaVlV4TFQ5MWNsVDNGYVZGUmVIWVdER1A0Ukt0cEM0cXpOUlFNcldrUDJnWTJldlN0V21RaTNwNHhscTVmaUhxeTd1RUxYV3NfNmZCdmdVX1lSSVVUVDJ5WXdvdUR0aHUwdG1xOXFLcUNTRTdBRVpWdi0wOG5TVnJYcnlEbnFjTGM1OExsTVhzamZGWHktT3VvTWVsQXV1OWJtdnptYnJTUmNNb09FSEVoZw?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "topic": "graph",
-      "publishedAt": "2026-12-25T23:30:06Z",
-      "readTimeMinutes": 3,
-      "summary": "NewsBreak: Local News & Alerts covers a new development in the Neo4j & Graph ecosystem: 💻 Several High-Paying IT Roles Now Hiring in Albuquerque. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
-      "tags": [
-        "Knowledge Graphs"
-      ],
-      "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "f72fdc736152",
-      "title": "💻 Carmel, IN Tech Hiring: Multiple High-Impact IT Roles Open Now",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQYTFyNTdZN1hPUElyekZIY1NTbm1MdWdFTDdGdFZra1h4ZC1HcDhjZ1BncU5NQmVLUG1HbVZ3S0lFSGZQaVo3YkR2QUhuWnRlUVR4a2RHd25NdXFQaFg3WWY1WnFPdFR1MklxS2Fyc3VjMU92Vzl1WVR1YU81ejBjaVBoa0FQcXJfeWhQaThsaGdnbHFETHh0TzdDRTk2UEh0UFZkNEJpTF9JZmFybGd5Q3hOdGhQM2ZuSW9UelpTTmxPamNPU2J5T1p1X2M?oc=5",
-      "source": "NewsBreak: Local News & Alerts",
-      "topic": "graph",
-      "publishedAt": "2026-12-24T19:41:33Z",
-      "readTimeMinutes": 3,
-      "summary": "NewsBreak: Local News & Alerts covers a new development in the Neo4j & Graph ecosystem: 💻 Carmel, IN Tech Hiring: Multiple High-Impact IT Roles Open Now. Open the original piece or use Google AI Mode below to explore architecture details and trade-offs.",
-      "whyItMatters": "Demonstrates practical patterns for combining graph databases with LLMs and enterprise entity resolution.",
-      "tags": [
-        "Knowledge Graphs"
-      ],
-      "interconnectionIds": [],
       "aiEnriched": false
     },
     {
@@ -1418,6 +1439,7 @@
         "SQL & BI"
       ],
       "interconnectionIds": [
+        "conn-1-agents-mcp",
         "conn-2-lakehouse-iceberg"
       ],
       "aiEnriched": false
@@ -1484,27 +1506,6 @@
         "AI Models"
       ],
       "interconnectionIds": [],
-      "aiEnriched": false
-    },
-    {
-      "id": "1fe79cef03fb",
-      "title": "What’s new with Google Data Cloud",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-google-data-cloud/",
-      "source": "Google Cloud Data",
-      "topic": "gemini",
-      "publishedAt": "2026-12-17T08:00:00Z",
-      "readTimeMinutes": 6,
-      "summary": "December 14 - December 18 Unified Pipelines & Connections in BigQuery Studio is now GA: The BigQuery pipelines & connections page is now generally available, bringing scheduled queries, BigQuery Data Transfers, Dataform workflows, notebooks, data preparations…",
-      "whyItMatters": "Signals how production AI agents are moving from chat demos to governed, tool-using engineering workflows.",
-      "tags": [
-        "Agents",
-        "MCP",
-        "Iceberg",
-        "Delta Lake"
-      ],
-      "interconnectionIds": [
-        "conn-1-agents-mcp"
-      ],
       "aiEnriched": false
     }
   ]
